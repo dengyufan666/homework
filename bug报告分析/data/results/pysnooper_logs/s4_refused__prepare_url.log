@@ -1,0 +1,41 @@
+    Source path:... C:\Users\dengyufan\AppData\Local\Doubao\User Data\sandbox_runtime\bases\443d029cf52a32ab98529bf54f395ce1\python\Lib\site-packages\requests\models.py
+    Starting var:.. self = <PreparedRequest [GET]>
+    Starting var:.. url = 'http://127.0.0.1:60759/'
+    Starting var:.. params = OrderedDict()
+    13:08:26.815071 call       481     def prepare_url(
+    13:08:26.863224 line       492         if isinstance(url, bytes):
+    13:08:26.876789 line       495             url = str(url)
+    13:08:26.893440 line       498         url = url.lstrip()
+    13:08:26.909910 line       503         if ":" in url and not url.lower().startswith("http"):
+    13:08:26.929191 line       508         try:
+    13:08:26.946683 line       509             scheme, auth, host, port, path, query, fragment = parse_url(url)
+    New var:....... scheme = 'http'
+    New var:....... auth = None
+    New var:....... host = '127.0.0.1'
+    New var:....... port = 60759
+    New var:....... path = '/'
+    New var:....... query = None
+    New var:....... fragment = None
+    13:08:26.963431 line       513         if not scheme:
+    13:08:27.115938 line       519         if not host:
+    13:08:27.137149 line       526         if not unicode_is_ascii(host):
+    13:08:27.159164 line       531         elif host.startswith(("*", ".")):
+    13:08:27.177510 line       535         netloc = auth or ""
+    New var:....... netloc = ''
+    13:08:27.198233 line       536         if netloc:
+    13:08:27.237410 line       538         netloc += host
+    Modified var:.. netloc = '127.0.0.1'
+    13:08:27.259607 line       539         if port:
+    13:08:27.298519 line       540             netloc += f":{port}"
+    Modified var:.. netloc = '127.0.0.1:60759'
+    13:08:27.317785 line       543         if not path:
+    13:08:27.362715 line       546         if isinstance(params, (str, bytes)):
+    13:08:27.386560 line       549         if params is not None:
+    13:08:27.407740 line       550             enc_params = self._encode_params(params)
+    New var:....... enc_params = ''
+    13:08:27.425931 line       554         if enc_params:
+    13:08:27.460055 line       560         url = requote_uri(urlunparse((scheme, netloc, path, "", query, fragment)))
+    13:08:27.479776 line       561         self.url = url
+    13:08:27.489584 return     561         self.url = url
+    Return value:.. None
+    Elapsed time: 00:00:00.704111

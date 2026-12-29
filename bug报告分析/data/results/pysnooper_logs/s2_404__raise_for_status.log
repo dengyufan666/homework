@@ -1,0 +1,18 @@
+Source path:... C:\Users\dengyufan\AppData\Local\Doubao\User Data\sandbox_runtime\bases\443d029cf52a32ab98529bf54f395ce1\python\Lib\site-packages\requests\models.py
+Starting var:.. self = <Response [404]>
+13:08:25.069340 call      1140     def raise_for_status(self) -> None:
+13:08:25.072931 line      1143         http_error_msg = ""
+New var:....... http_error_msg = ''
+13:08:25.083579 line      1144         if isinstance(self.reason, bytes):
+13:08:25.104318 line      1154             reason = self.reason
+New var:....... reason = 'Not Found'
+13:08:25.110096 line      1156         if 400 <= self.status_code < 500:
+13:08:25.135809 line      1158                 f"{self.status_code} Client Error: {reason} for url: {self.url}"
+13:08:25.145989 line      1157             http_error_msg = (
+Modified var:.. http_error_msg = '404 Client Error: Not Found for url: http://127.0.0.1:60746/missing'
+13:08:25.155752 line      1166         if http_error_msg:
+13:08:25.178152 line      1167             raise HTTPError(http_error_msg, response=self)
+13:08:25.194932 exception 1167             raise HTTPError(http_error_msg, response=self)
+Exception:..... requests.exceptions.HTTPError: 404 Cli...for url: http://127.0.0.1:60746/missing
+Call ended by exception
+Elapsed time: 00:00:00.175632

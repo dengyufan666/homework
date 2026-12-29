@@ -1,0 +1,3462 @@
+{
+  "requests_version": "2.34.2",
+  "parser": "libcst",
+  "libcst_version": "",
+  "summary": {
+    "files_parsed": 19,
+    "lines": 6385,
+    "cst_nodes": 73239,
+    "classes": 52,
+    "functions": 267,
+    "raise_sites": 65,
+    "catches": 81,
+    "warnings": 9,
+    "public_api_exported": 25,
+    "resolved_exports": 22,
+    "export_functions": 9,
+    "export_classes": 13,
+    "export_variables": 1,
+    "export_modules": 2,
+    "public_functions": 73,
+    "public_classes": 51,
+    "public_methods": 108,
+    "docstring_ratio": 0.7974,
+    "annotated_ratio": 0.7759
+  },
+  "exports": [
+    {
+      "name": "ConnectionError",
+      "from_module": "exceptions",
+      "source_name": "ConnectionError",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 70,
+      "signature": "class ConnectionError(RequestException)"
+    },
+    {
+      "name": "ConnectTimeout",
+      "from_module": "exceptions",
+      "source_name": "ConnectTimeout",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 91,
+      "signature": "class ConnectTimeout(ConnectionError, Timeout)"
+    },
+    {
+      "name": "HTTPError",
+      "from_module": "exceptions",
+      "source_name": "HTTPError",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 66,
+      "signature": "class HTTPError(RequestException)"
+    },
+    {
+      "name": "JSONDecodeError",
+      "from_module": "exceptions",
+      "source_name": "JSONDecodeError",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 42,
+      "signature": "class JSONDecodeError(InvalidJSONError, CompatJSONDecodeError)"
+    },
+    {
+      "name": "PreparedRequest",
+      "from_module": "models",
+      "source_name": "PreparedRequest",
+      "kind": "class",
+      "def_file": "models.py",
+      "def_line": 376,
+      "signature": "class PreparedRequest(RequestEncodingMixin, RequestHooksMixin)"
+    },
+    {
+      "name": "ReadTimeout",
+      "from_module": "exceptions",
+      "source_name": "ReadTimeout",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 98,
+      "signature": "class ReadTimeout(Timeout)"
+    },
+    {
+      "name": "Request",
+      "from_module": "models",
+      "source_name": "Request",
+      "kind": "class",
+      "def_file": "models.py",
+      "def_line": 283,
+      "signature": "class Request(RequestHooksMixin)"
+    },
+    {
+      "name": "RequestException",
+      "from_module": "exceptions",
+      "source_name": "RequestException",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 20,
+      "signature": "class RequestException(IOError)"
+    },
+    {
+      "name": "Response",
+      "from_module": "models",
+      "source_name": "Response",
+      "kind": "class",
+      "def_file": "models.py",
+      "def_line": 730,
+      "signature": "class Response"
+    },
+    {
+      "name": "Session",
+      "from_module": "sessions",
+      "source_name": "Session",
+      "kind": "class",
+      "def_file": "sessions.py",
+      "def_line": 395,
+      "signature": "class Session(SessionRedirectMixin)"
+    },
+    {
+      "name": "Timeout",
+      "from_module": "exceptions",
+      "source_name": "Timeout",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 82,
+      "signature": "class Timeout(RequestException)"
+    },
+    {
+      "name": "TooManyRedirects",
+      "from_module": "exceptions",
+      "source_name": "TooManyRedirects",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 106,
+      "signature": "class TooManyRedirects(RequestException)"
+    },
+    {
+      "name": "URLRequired",
+      "from_module": "exceptions",
+      "source_name": "URLRequired",
+      "kind": "class",
+      "def_file": "exceptions.py",
+      "def_line": 102,
+      "signature": "class URLRequired(RequestException)"
+    },
+    {
+      "name": "codes",
+      "from_module": "status_codes",
+      "source_name": "codes",
+      "kind": "variable",
+      "def_file": "status_codes.py",
+      "def_line": 0,
+      "signature": "codes = <赋值或实例>"
+    },
+    {
+      "name": "delete",
+      "from_module": "api",
+      "source_name": "delete",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 171,
+      "signature": "delete(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response"
+    },
+    {
+      "name": "get",
+      "from_module": "api",
+      "source_name": "get",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 74,
+      "signature": "get(url: _t.UriType, params: _t.ParamsType = None, **kwargs: Unpack[_t.GetKwargs]) -> Response"
+    },
+    {
+      "name": "head",
+      "from_module": "api",
+      "source_name": "head",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 102,
+      "signature": "head(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response"
+    },
+    {
+      "name": "options",
+      "from_module": "api",
+      "source_name": "options",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 90,
+      "signature": "options(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response"
+    },
+    {
+      "name": "packages",
+      "from_module": "(子模块)",
+      "source_name": "packages",
+      "kind": "module",
+      "def_file": "packages/__init__.py",
+      "def_line": 0,
+      "signature": "module packages"
+    },
+    {
+      "name": "patch",
+      "from_module": "api",
+      "source_name": "patch",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 154,
+      "signature": "patch(url: _t.UriType, data: _t.DataType = None, **kwargs: Unpack[_t.DataKwargs]) -> Response"
+    },
+    {
+      "name": "post",
+      "from_module": "api",
+      "source_name": "post",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 117,
+      "signature": "post(url: _t.UriType, data: _t.DataType = None, json: _t.JsonType = None, **kwargs: Unpack[_t.PostKwargs],) -> Response"
+    },
+    {
+      "name": "put",
+      "from_module": "api",
+      "source_name": "put",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 137,
+      "signature": "put(url: _t.UriType, data: _t.DataType = None, **kwargs: Unpack[_t.DataKwargs]) -> Response"
+    },
+    {
+      "name": "request",
+      "from_module": "api",
+      "source_name": "request",
+      "kind": "function",
+      "def_file": "api.py",
+      "def_line": 24,
+      "signature": "request(method: str, url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response"
+    },
+    {
+      "name": "session",
+      "from_module": "sessions",
+      "source_name": "session",
+      "kind": "function",
+      "def_file": "sessions.py",
+      "def_line": 908,
+      "signature": "session() -> Session"
+    },
+    {
+      "name": "utils",
+      "from_module": "(子模块)",
+      "source_name": "utils",
+      "kind": "module",
+      "def_file": "utils/__init__.py",
+      "def_line": 0,
+      "signature": "module utils"
+    }
+  ],
+  "public_surface": [
+    {
+      "module": "__init__",
+      "qualname": "check_compatibility",
+      "name": "check_compatibility",
+      "kind": "function",
+      "signature": "check_compatibility(urllib3_version: str, chardet_version: str | None, charset_normalizer_version: str | None,) -> None",
+      "line": 60,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "_internal_utils",
+      "qualname": "to_native_string",
+      "name": "to_native_string",
+      "kind": "function",
+      "signature": "to_native_string(string: str | bytes, encoding: str = \"ascii\") -> str",
+      "line": 26,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "_internal_utils",
+      "qualname": "unicode_is_ascii",
+      "name": "unicode_is_ascii",
+      "kind": "function",
+      "signature": "unicode_is_ascii(u_string: str) -> bool",
+      "line": 39,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "_types",
+      "qualname": "SupportsRead",
+      "name": "SupportsRead",
+      "kind": "class",
+      "signature": "class SupportsRead(Protocol[_T_co])",
+      "line": 28,
+      "decorators": [
+        "runtime_checkable"
+      ],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "_types",
+      "qualname": "SupportsRead.read",
+      "name": "read",
+      "kind": "method",
+      "signature": "read(self, length: int = ..., /) -> _T_co",
+      "line": 29,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "_types",
+      "qualname": "SupportsItems",
+      "name": "SupportsItems",
+      "kind": "class",
+      "signature": "class SupportsItems(Protocol[_KT_co, _VT_co])",
+      "line": 33,
+      "decorators": [
+        "runtime_checkable"
+      ],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "_types",
+      "qualname": "SupportsItems.items",
+      "name": "items",
+      "kind": "method",
+      "signature": "items(self) -> Iterable[tuple[_KT_co, _VT_co]]",
+      "line": 34,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "_types",
+      "qualname": "is_prepared",
+      "name": "is_prepared",
+      "kind": "function",
+      "signature": "is_prepared(request: PreparedRequest) -> TypeIs[_ValidatedRequest]",
+      "line": 42,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "_types",
+      "qualname": "BaseRequestKwargs",
+      "name": "BaseRequestKwargs",
+      "kind": "class",
+      "signature": "class BaseRequestKwargs(TypedDict)",
+      "line": 152,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "_types",
+      "qualname": "RequestKwargs",
+      "name": "RequestKwargs",
+      "kind": "class",
+      "signature": "class RequestKwargs(BaseRequestKwargs)",
+      "line": 165,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "_types",
+      "qualname": "GetKwargs",
+      "name": "GetKwargs",
+      "kind": "class",
+      "signature": "class GetKwargs(BaseRequestKwargs)",
+      "line": 172,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "_types",
+      "qualname": "PostKwargs",
+      "name": "PostKwargs",
+      "kind": "class",
+      "signature": "class PostKwargs(BaseRequestKwargs)",
+      "line": 176,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "_types",
+      "qualname": "DataKwargs",
+      "name": "DataKwargs",
+      "kind": "class",
+      "signature": "class DataKwargs(BaseRequestKwargs)",
+      "line": 179,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "adapters",
+      "qualname": "SOCKSProxyManager",
+      "name": "SOCKSProxyManager",
+      "kind": "function",
+      "signature": "SOCKSProxyManager(*args: Any, **kwargs: Any) -> None",
+      "line": 66,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "BaseAdapter",
+      "name": "BaseAdapter",
+      "kind": "class",
+      "signature": "class BaseAdapter",
+      "line": 122,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "adapters",
+      "qualname": "BaseAdapter.send",
+      "name": "send",
+      "kind": "method",
+      "signature": "send(self, request: PreparedRequest, stream: bool = False, timeout: _t.TimeoutType = None, verify: _t.VerifyType = True, cert: _t.CertType = None, proxies: dict[str, str] | None = None,) -> Response",
+      "line": 128,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "BaseAdapter.close",
+      "name": "close",
+      "kind": "method",
+      "signature": "close(self) -> None",
+      "line": 153,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter",
+      "name": "HTTPAdapter",
+      "kind": "class",
+      "signature": "class HTTPAdapter(BaseAdapter)",
+      "line": 158,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.init_poolmanager",
+      "name": "init_poolmanager",
+      "kind": "method",
+      "signature": "init_poolmanager(self, connections: int, maxsize: int, block: bool = DEFAULT_POOLBLOCK, **pool_kwargs: Any,) -> None",
+      "line": 239,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.proxy_manager_for",
+      "name": "proxy_manager_for",
+      "kind": "method",
+      "signature": "proxy_manager_for(self, proxy: str, **proxy_kwargs: Any) -> Any",
+      "line": 269,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.cert_verify",
+      "name": "cert_verify",
+      "kind": "method",
+      "signature": "cert_verify(self, conn: Any, url: str, verify: _t.VerifyType, cert: _t.CertType) -> None",
+      "line": 307,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.build_response",
+      "name": "build_response",
+      "kind": "method",
+      "signature": "build_response(self, req: PreparedRequest, resp: Any) -> Response",
+      "line": 365,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.build_connection_pool_key_attributes",
+      "name": "build_connection_pool_key_attributes",
+      "kind": "method",
+      "signature": "build_connection_pool_key_attributes(self, request: PreparedRequest, verify: _t.VerifyType, cert: _t.CertType = None) -> tuple[dict[str, Any], dict[str, Any]]",
+      "line": 403,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.get_connection_with_tls_context",
+      "name": "get_connection_with_tls_context",
+      "kind": "method",
+      "signature": "get_connection_with_tls_context(self, request: PreparedRequest, verify: _t.VerifyType, proxies: dict[str, str] | None = None, cert: _t.CertType = None,) -> HTTPConnectionPool",
+      "line": 455,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.get_connection",
+      "name": "get_connection",
+      "kind": "method",
+      "signature": "get_connection(self, url: str, proxies: dict[str, str] | None = None) -> HTTPConnectionPool",
+      "line": 512,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.close",
+      "name": "close",
+      "kind": "method",
+      "signature": "close(self) -> None",
+      "line": 555,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.request_url",
+      "name": "request_url",
+      "kind": "method",
+      "signature": "request_url(self, request: PreparedRequest, proxies: dict[str, str] | None) -> str",
+      "line": 565,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.add_headers",
+      "name": "add_headers",
+      "kind": "method",
+      "signature": "add_headers(self, request: PreparedRequest, **kwargs: Any) -> None",
+      "line": 599,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.proxy_headers",
+      "name": "proxy_headers",
+      "kind": "method",
+      "signature": "proxy_headers(self, proxy: str) -> dict[str, str]",
+      "line": 613,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "adapters",
+      "qualname": "HTTPAdapter.send",
+      "name": "send",
+      "kind": "method",
+      "signature": "send(self, request: PreparedRequest, stream: bool = False, timeout: _t.TimeoutType = None, verify: _t.VerifyType = True, cert: _t.CertType = None, proxies: dict[str, str] | None = None,) -> Response",
+      "line": 634,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "request",
+      "name": "request",
+      "kind": "function",
+      "signature": "request(method: str, url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response",
+      "line": 24,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "get",
+      "name": "get",
+      "kind": "function",
+      "signature": "get(url: _t.UriType, params: _t.ParamsType = None, **kwargs: Unpack[_t.GetKwargs]) -> Response",
+      "line": 74,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "options",
+      "name": "options",
+      "kind": "function",
+      "signature": "options(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response",
+      "line": 90,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "head",
+      "name": "head",
+      "kind": "function",
+      "signature": "head(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response",
+      "line": 102,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "post",
+      "name": "post",
+      "kind": "function",
+      "signature": "post(url: _t.UriType, data: _t.DataType = None, json: _t.JsonType = None, **kwargs: Unpack[_t.PostKwargs],) -> Response",
+      "line": 117,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "put",
+      "name": "put",
+      "kind": "function",
+      "signature": "put(url: _t.UriType, data: _t.DataType = None, **kwargs: Unpack[_t.DataKwargs]) -> Response",
+      "line": 137,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "patch",
+      "name": "patch",
+      "kind": "function",
+      "signature": "patch(url: _t.UriType, data: _t.DataType = None, **kwargs: Unpack[_t.DataKwargs]) -> Response",
+      "line": 154,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "api",
+      "qualname": "delete",
+      "name": "delete",
+      "kind": "function",
+      "signature": "delete(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response",
+      "line": 171,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "auth",
+      "qualname": "AuthBase",
+      "name": "AuthBase",
+      "kind": "class",
+      "signature": "class AuthBase",
+      "line": 78,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "auth",
+      "qualname": "HTTPBasicAuth",
+      "name": "HTTPBasicAuth",
+      "kind": "class",
+      "signature": "class HTTPBasicAuth(AuthBase)",
+      "line": 85,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "auth",
+      "qualname": "HTTPProxyAuth",
+      "name": "HTTPProxyAuth",
+      "kind": "class",
+      "signature": "class HTTPProxyAuth(HTTPBasicAuth)",
+      "line": 116,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "auth",
+      "qualname": "HTTPDigestAuth",
+      "name": "HTTPDigestAuth",
+      "kind": "class",
+      "signature": "class HTTPDigestAuth(AuthBase)",
+      "line": 124,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "auth",
+      "qualname": "HTTPDigestAuth.init_per_thread_state",
+      "name": "init_per_thread_state",
+      "kind": "method",
+      "signature": "init_per_thread_state(self) -> None",
+      "line": 147,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "auth",
+      "qualname": "HTTPDigestAuth.build_digest_header",
+      "name": "build_digest_header",
+      "kind": "method",
+      "signature": "build_digest_header(self, method: str, url: str) -> str | None",
+      "line": 157,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "auth",
+      "qualname": "HTTPDigestAuth.handle_redirect",
+      "name": "handle_redirect",
+      "kind": "method",
+      "signature": "handle_redirect(self, r: Response, **kwargs: Any) -> None",
+      "line": 268,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "auth",
+      "qualname": "HTTPDigestAuth.handle_401",
+      "name": "handle_401",
+      "kind": "method",
+      "signature": "handle_401(self, r: Response, **kwargs: Any) -> Response",
+      "line": 273,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest",
+      "name": "MockRequest",
+      "kind": "class",
+      "signature": "class MockRequest",
+      "line": 31,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.get_type",
+      "name": "get_type",
+      "kind": "method",
+      "signature": "get_type(self) -> str",
+      "line": 51,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.get_host",
+      "name": "get_host",
+      "kind": "method",
+      "signature": "get_host(self) -> str",
+      "line": 54,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.get_origin_req_host",
+      "name": "get_origin_req_host",
+      "kind": "method",
+      "signature": "get_origin_req_host(self) -> str",
+      "line": 57,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.get_full_url",
+      "name": "get_full_url",
+      "kind": "method",
+      "signature": "get_full_url(self) -> str",
+      "line": 60,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.is_unverifiable",
+      "name": "is_unverifiable",
+      "kind": "method",
+      "signature": "is_unverifiable(self) -> bool",
+      "line": 80,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.has_header",
+      "name": "has_header",
+      "kind": "method",
+      "signature": "has_header(self, name: str) -> bool",
+      "line": 83,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.get_header",
+      "name": "get_header",
+      "kind": "method",
+      "signature": "get_header(self, name: str, default: str | None = None) -> str | None",
+      "line": 86,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.add_header",
+      "name": "add_header",
+      "kind": "method",
+      "signature": "add_header(self, key: str, val: str) -> None",
+      "line": 89,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.add_unredirected_header",
+      "name": "add_unredirected_header",
+      "kind": "method",
+      "signature": "add_unredirected_header(self, name: str, value: str) -> None",
+      "line": 95,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.get_new_headers",
+      "name": "get_new_headers",
+      "kind": "method",
+      "signature": "get_new_headers(self) -> dict[str, str]",
+      "line": 98,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.unverifiable",
+      "name": "unverifiable",
+      "kind": "method",
+      "signature": "unverifiable(self) -> bool",
+      "line": 102,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.origin_req_host",
+      "name": "origin_req_host",
+      "kind": "method",
+      "signature": "origin_req_host(self) -> str",
+      "line": 106,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockRequest.host",
+      "name": "host",
+      "kind": "method",
+      "signature": "host(self) -> str",
+      "line": 110,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockResponse",
+      "name": "MockResponse",
+      "kind": "class",
+      "signature": "class MockResponse",
+      "line": 114,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockResponse.info",
+      "name": "info",
+      "kind": "method",
+      "signature": "info(self) -> Any",
+      "line": 128,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "MockResponse.getheaders",
+      "name": "getheaders",
+      "kind": "method",
+      "signature": "getheaders(self, name: str) -> Any",
+      "line": 131,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "extract_cookies_to_jar",
+      "name": "extract_cookies_to_jar",
+      "kind": "function",
+      "signature": "extract_cookies_to_jar(jar: CookieJar, request: PreparedRequest, response: Any) -> None",
+      "line": 135,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "get_cookie_header",
+      "name": "get_cookie_header",
+      "kind": "function",
+      "signature": "get_cookie_header(jar: CookieJar, request: PreparedRequest) -> str | None",
+      "line": 153,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "remove_cookie_by_name",
+      "name": "remove_cookie_by_name",
+      "kind": "function",
+      "signature": "remove_cookie_by_name(cookiejar: CookieJar, name: str, domain: str | None = None, path: str | None = None) -> None",
+      "line": 164,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "CookieConflictError",
+      "name": "CookieConflictError",
+      "kind": "class",
+      "signature": "class CookieConflictError(RuntimeError)",
+      "line": 185,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar",
+      "name": "RequestsCookieJar",
+      "kind": "class",
+      "signature": "class RequestsCookieJar(CookieJar, MutableMapping[str, str | None])",
+      "line": 191,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.get",
+      "name": "get",
+      "kind": "method",
+      "signature": "get(self, name: str, default: str | None = None, domain: str | None = None, path: str | None = None,) -> str | None",
+      "line": 211,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.set",
+      "name": "set",
+      "kind": "method",
+      "signature": "set(self, name: str, value: str | Morsel[dict[str, str]] | None, **kwargs: Any) -> Cookie | None",
+      "line": 229,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.iterkeys",
+      "name": "iterkeys",
+      "kind": "method",
+      "signature": "iterkeys(self) -> Iterator[str]",
+      "line": 250,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.keys",
+      "name": "keys",
+      "kind": "method",
+      "signature": "keys(self) -> list[str]",
+      "line": 259,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.itervalues",
+      "name": "itervalues",
+      "kind": "method",
+      "signature": "itervalues(self) -> Iterator[str | None]",
+      "line": 267,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.values",
+      "name": "values",
+      "kind": "method",
+      "signature": "values(self) -> list[str | None]",
+      "line": 276,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.iteritems",
+      "name": "iteritems",
+      "kind": "method",
+      "signature": "iteritems(self) -> Iterator[tuple[str, str | None]]",
+      "line": 284,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.items",
+      "name": "items",
+      "kind": "method",
+      "signature": "items(self) -> list[tuple[str, str | None]]",
+      "line": 293,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.list_domains",
+      "name": "list_domains",
+      "kind": "method",
+      "signature": "list_domains(self) -> list[str]",
+      "line": 302,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.list_paths",
+      "name": "list_paths",
+      "kind": "method",
+      "signature": "list_paths(self) -> list[str]",
+      "line": 310,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.multiple_domains",
+      "name": "multiple_domains",
+      "kind": "method",
+      "signature": "multiple_domains(self) -> bool",
+      "line": 318,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.get_dict",
+      "name": "get_dict",
+      "kind": "method",
+      "signature": "get_dict(self, domain: str | None = None, path: str | None = None) -> dict[str, str | None]",
+      "line": 331,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.set_cookie",
+      "name": "set_cookie",
+      "kind": "method",
+      "signature": "set_cookie(self, cookie: Cookie, *args: Any, **kwargs: Any) -> None",
+      "line": 382,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.update",
+      "name": "update",
+      "kind": "method",
+      "signature": "update(self, other: CookieJar | SupportsKeysAndGetItem[str, str]) -> None",
+      "line": 391,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.copy",
+      "name": "copy",
+      "kind": "method",
+      "signature": "copy(self) -> RequestsCookieJar",
+      "line": 467,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "RequestsCookieJar.get_policy",
+      "name": "get_policy",
+      "kind": "method",
+      "signature": "get_policy(self) -> CookiePolicy",
+      "line": 474,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "create_cookie",
+      "name": "create_cookie",
+      "kind": "function",
+      "signature": "create_cookie(name: str, value: str, **kwargs: Any) -> Cookie",
+      "line": 494,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "morsel_to_cookie",
+      "name": "morsel_to_cookie",
+      "kind": "function",
+      "signature": "morsel_to_cookie(morsel: Morsel[Any]) -> Cookie",
+      "line": 531,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "cookiejar_from_dict",
+      "name": "cookiejar_from_dict",
+      "kind": "function",
+      "signature": "cookiejar_from_dict(cookie_dict: dict[str, str] | None, cookiejar: None = None, overwrite: bool = True,) -> RequestsCookieJar",
+      "line": 564,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "cookiejar_from_dict",
+      "name": "cookiejar_from_dict",
+      "kind": "function",
+      "signature": "cookiejar_from_dict(cookie_dict: dict[str, str] | None, cookiejar: _CookieJarT, overwrite: bool = True,) -> _CookieJarT",
+      "line": 572,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "cookiejar_from_dict",
+      "name": "cookiejar_from_dict",
+      "kind": "function",
+      "signature": "cookiejar_from_dict(cookie_dict: dict[str, str] | None, cookiejar: CookieJar | None = None, overwrite: bool = True,) -> CookieJar",
+      "line": 579,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "cookies",
+      "qualname": "merge_cookies",
+      "name": "merge_cookies",
+      "kind": "function",
+      "signature": "merge_cookies(cookiejar: CookieJar, cookies: dict[str, str] | CookieJar | None) -> CookieJar",
+      "line": 604,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "exceptions",
+      "qualname": "RequestException",
+      "name": "RequestException",
+      "kind": "class",
+      "signature": "class RequestException(IOError)",
+      "line": 20,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "InvalidJSONError",
+      "name": "InvalidJSONError",
+      "kind": "class",
+      "signature": "class InvalidJSONError(RequestException)",
+      "line": 38,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "JSONDecodeError",
+      "name": "JSONDecodeError",
+      "kind": "class",
+      "signature": "class JSONDecodeError(InvalidJSONError, CompatJSONDecodeError)",
+      "line": 42,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "HTTPError",
+      "name": "HTTPError",
+      "kind": "class",
+      "signature": "class HTTPError(RequestException)",
+      "line": 66,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "ConnectionError",
+      "name": "ConnectionError",
+      "kind": "class",
+      "signature": "class ConnectionError(RequestException)",
+      "line": 70,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "ProxyError",
+      "name": "ProxyError",
+      "kind": "class",
+      "signature": "class ProxyError(ConnectionError)",
+      "line": 74,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "SSLError",
+      "name": "SSLError",
+      "kind": "class",
+      "signature": "class SSLError(ConnectionError)",
+      "line": 78,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "Timeout",
+      "name": "Timeout",
+      "kind": "class",
+      "signature": "class Timeout(RequestException)",
+      "line": 82,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "ConnectTimeout",
+      "name": "ConnectTimeout",
+      "kind": "class",
+      "signature": "class ConnectTimeout(ConnectionError, Timeout)",
+      "line": 91,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "ReadTimeout",
+      "name": "ReadTimeout",
+      "kind": "class",
+      "signature": "class ReadTimeout(Timeout)",
+      "line": 98,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "URLRequired",
+      "name": "URLRequired",
+      "kind": "class",
+      "signature": "class URLRequired(RequestException)",
+      "line": 102,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "TooManyRedirects",
+      "name": "TooManyRedirects",
+      "kind": "class",
+      "signature": "class TooManyRedirects(RequestException)",
+      "line": 106,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "MissingSchema",
+      "name": "MissingSchema",
+      "kind": "class",
+      "signature": "class MissingSchema(RequestException, ValueError)",
+      "line": 110,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "InvalidSchema",
+      "name": "InvalidSchema",
+      "kind": "class",
+      "signature": "class InvalidSchema(RequestException, ValueError)",
+      "line": 114,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "InvalidURL",
+      "name": "InvalidURL",
+      "kind": "class",
+      "signature": "class InvalidURL(RequestException, ValueError)",
+      "line": 118,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "InvalidHeader",
+      "name": "InvalidHeader",
+      "kind": "class",
+      "signature": "class InvalidHeader(RequestException, ValueError)",
+      "line": 122,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "InvalidProxyURL",
+      "name": "InvalidProxyURL",
+      "kind": "class",
+      "signature": "class InvalidProxyURL(InvalidURL)",
+      "line": 126,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "ChunkedEncodingError",
+      "name": "ChunkedEncodingError",
+      "kind": "class",
+      "signature": "class ChunkedEncodingError(RequestException)",
+      "line": 130,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "ContentDecodingError",
+      "name": "ContentDecodingError",
+      "kind": "class",
+      "signature": "class ContentDecodingError(RequestException, BaseHTTPError)",
+      "line": 134,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "StreamConsumedError",
+      "name": "StreamConsumedError",
+      "kind": "class",
+      "signature": "class StreamConsumedError(RequestException, TypeError)",
+      "line": 138,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "RetryError",
+      "name": "RetryError",
+      "kind": "class",
+      "signature": "class RetryError(RequestException)",
+      "line": 142,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "UnrewindableBodyError",
+      "name": "UnrewindableBodyError",
+      "kind": "class",
+      "signature": "class UnrewindableBodyError(RequestException)",
+      "line": 146,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "RequestsWarning",
+      "name": "RequestsWarning",
+      "kind": "class",
+      "signature": "class RequestsWarning(Warning)",
+      "line": 153,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "FileModeWarning",
+      "name": "FileModeWarning",
+      "kind": "class",
+      "signature": "class FileModeWarning(RequestsWarning, DeprecationWarning)",
+      "line": 157,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "exceptions",
+      "qualname": "RequestsDependencyWarning",
+      "name": "RequestsDependencyWarning",
+      "kind": "class",
+      "signature": "class RequestsDependencyWarning(RequestsWarning)",
+      "line": 161,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "help",
+      "qualname": "info",
+      "name": "info",
+      "kind": "function",
+      "signature": "info() -> dict[str, Any]",
+      "line": 69,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "help",
+      "qualname": "main",
+      "name": "main",
+      "kind": "function",
+      "signature": "main()",
+      "line": 128,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "hooks",
+      "qualname": "default_hooks",
+      "name": "default_hooks",
+      "kind": "function",
+      "signature": "default_hooks() -> dict[str, list[_t.HookType]]",
+      "line": 25,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "hooks",
+      "qualname": "dispatch_hook",
+      "name": "dispatch_hook",
+      "kind": "function",
+      "signature": "dispatch_hook(key: str, hooks: _t.HooksInputType | None, hook_data: Response, **kwargs: Any,) -> Response",
+      "line": 32,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "RequestEncodingMixin",
+      "name": "RequestEncodingMixin",
+      "kind": "class",
+      "signature": "class RequestEncodingMixin",
+      "line": 109,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "models",
+      "qualname": "RequestEncodingMixin.path_url",
+      "name": "path_url",
+      "kind": "method",
+      "signature": "path_url(self) -> str",
+      "line": 113,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "RequestHooksMixin",
+      "name": "RequestHooksMixin",
+      "kind": "class",
+      "signature": "class RequestHooksMixin",
+      "line": 255,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "models",
+      "qualname": "RequestHooksMixin.register_hook",
+      "name": "register_hook",
+      "kind": "method",
+      "signature": "register_hook(self, event: str, hook: Iterable[_t.HookType] | _t.HookType) -> None",
+      "line": 258,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "RequestHooksMixin.deregister_hook",
+      "name": "deregister_hook",
+      "kind": "method",
+      "signature": "deregister_hook(self, event: str, hook: _t.HookType) -> bool",
+      "line": 271,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Request",
+      "name": "Request",
+      "kind": "class",
+      "signature": "class Request(RequestHooksMixin)",
+      "line": 283,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "models",
+      "qualname": "Request.prepare",
+      "name": "prepare",
+      "kind": "method",
+      "signature": "prepare(self) -> PreparedRequest",
+      "line": 358,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest",
+      "name": "PreparedRequest",
+      "kind": "class",
+      "signature": "class PreparedRequest(RequestEncodingMixin, RequestHooksMixin)",
+      "line": 376,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare",
+      "name": "prepare",
+      "kind": "method",
+      "signature": "prepare(self, method: str | None = None, url: _t.UriType | None = None, headers: Mapping[str, str | bytes] | None = None, files: _t.FilesType = None, data: _t.DataType = None, params: _t.ParamsType = None, auth: _t.AuthType = None, cookies: RequestsCookieJar | CookieJar | dict[str, str] | None = None, hooks: _t.HooksInputType | None = None, json: _t.JsonType = None,) -> None",
+      "line": 422,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.copy",
+      "name": "copy",
+      "kind": "method",
+      "signature": "copy(self) -> PreparedRequest",
+      "line": 454,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_method",
+      "name": "prepare_method",
+      "kind": "method",
+      "signature": "prepare_method(self, method: str | None) -> None",
+      "line": 465,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_url",
+      "name": "prepare_url",
+      "kind": "method",
+      "signature": "prepare_url(self, url: _t.UriType, params: _t.ParamsType,) -> None",
+      "line": 481,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_headers",
+      "name": "prepare_headers",
+      "kind": "method",
+      "signature": "prepare_headers(self, headers: Mapping[str, str | bytes] | None) -> None",
+      "line": 563,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_body",
+      "name": "prepare_body",
+      "kind": "method",
+      "signature": "prepare_body(self, data: _t.DataType, files: _t.FilesType, json: _t.JsonType = None) -> None",
+      "line": 574,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_content_length",
+      "name": "prepare_content_length",
+      "kind": "method",
+      "signature": "prepare_content_length(self, body: _t.BodyType) -> None",
+      "line": 652,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_auth",
+      "name": "prepare_auth",
+      "kind": "method",
+      "signature": "prepare_auth(self, auth: _t.AuthType, url: _t.UriType = \"\",) -> None",
+      "line": 668,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_cookies",
+      "name": "prepare_cookies",
+      "kind": "method",
+      "signature": "prepare_cookies(self, cookies: RequestsCookieJar | CookieJar | dict[str, str] | None) -> None",
+      "line": 697,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "PreparedRequest.prepare_hooks",
+      "name": "prepare_hooks",
+      "kind": "method",
+      "signature": "prepare_hooks(self, hooks: _t.HooksInputType | None) -> None",
+      "line": 720,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response",
+      "name": "Response",
+      "kind": "class",
+      "signature": "class Response",
+      "line": 730,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "models",
+      "qualname": "Response.ok",
+      "name": "ok",
+      "kind": "method",
+      "signature": "ok(self) -> bool",
+      "line": 860,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.is_redirect",
+      "name": "is_redirect",
+      "kind": "method",
+      "signature": "is_redirect(self) -> bool",
+      "line": 875,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.is_permanent_redirect",
+      "name": "is_permanent_redirect",
+      "kind": "method",
+      "signature": "is_permanent_redirect(self) -> bool",
+      "line": 882,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.next",
+      "name": "next",
+      "kind": "method",
+      "signature": "next(self) -> PreparedRequest | None",
+      "line": 890,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.apparent_encoding",
+      "name": "apparent_encoding",
+      "kind": "method",
+      "signature": "apparent_encoding(self) -> str | None",
+      "line": 895,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.iter_content",
+      "name": "iter_content",
+      "kind": "method",
+      "signature": "iter_content(self, chunk_size: int | None = 1, decode_unicode: Literal[False] = False) -> Iterator[bytes]",
+      "line": 905,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.iter_content",
+      "name": "iter_content",
+      "kind": "method",
+      "signature": "iter_content(self, chunk_size: int | None = 1, *, decode_unicode: Literal[True]) -> Iterator[str | bytes]",
+      "line": 909,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.iter_content",
+      "name": "iter_content",
+      "kind": "method",
+      "signature": "iter_content(self, chunk_size: int | None = 1, decode_unicode: bool = False) -> Iterator[str | bytes]",
+      "line": 912,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.iter_lines",
+      "name": "iter_lines",
+      "kind": "method",
+      "signature": "iter_lines(self, chunk_size: int = ITER_CHUNK_SIZE, decode_unicode: Literal[False] = False, delimiter: bytes | None = None,) -> Iterator[bytes]",
+      "line": 976,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.iter_lines",
+      "name": "iter_lines",
+      "kind": "method",
+      "signature": "iter_lines(self, chunk_size: int = ITER_CHUNK_SIZE, *, decode_unicode: Literal[True], delimiter: str | bytes | None = None,) -> Iterator[str | bytes]",
+      "line": 983,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.iter_lines",
+      "name": "iter_lines",
+      "kind": "method",
+      "signature": "iter_lines(self, chunk_size: int = ITER_CHUNK_SIZE, decode_unicode: bool = False, delimiter: str | bytes | None = None,) -> Iterator[str | bytes]",
+      "line": 990,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.content",
+      "name": "content",
+      "kind": "method",
+      "signature": "content(self) -> bytes",
+      "line": 1031,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.text",
+      "name": "text",
+      "kind": "method",
+      "signature": "text(self) -> str",
+      "line": 1050,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.json",
+      "name": "json",
+      "kind": "method",
+      "signature": "json(self, **kwargs: Any) -> Any",
+      "line": 1087,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.links",
+      "name": "links",
+      "kind": "method",
+      "signature": "links(self) -> dict[str, dict[str, str]]",
+      "line": 1123,
+      "decorators": [
+        "property"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.raise_for_status",
+      "name": "raise_for_status",
+      "kind": "method",
+      "signature": "raise_for_status(self) -> None",
+      "line": 1140,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "models",
+      "qualname": "Response.close",
+      "name": "close",
+      "kind": "method",
+      "signature": "close(self) -> None",
+      "line": 1169,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "merge_setting",
+      "name": "merge_setting",
+      "kind": "function",
+      "signature": "merge_setting(request_setting: Any, session_setting: Any, dict_class: type = OrderedDict) -> Any",
+      "line": 76,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "merge_hooks",
+      "name": "merge_hooks",
+      "kind": "function",
+      "signature": "merge_hooks(request_hooks: _t.HooksType, session_hooks: _t.HooksType, dict_class: type = OrderedDict,) -> _t.HooksType",
+      "line": 108,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin",
+      "name": "SessionRedirectMixin",
+      "kind": "class",
+      "signature": "class SessionRedirectMixin",
+      "line": 127,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": false
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin.send",
+      "name": "send",
+      "kind": "method",
+      "signature": "send(self, request: PreparedRequest, **kwargs: Any) -> Response",
+      "line": 132,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin.get_redirect_target",
+      "name": "get_redirect_target",
+      "kind": "method",
+      "signature": "get_redirect_target(self, resp: Response) -> str | None",
+      "line": 134,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin.should_strip_auth",
+      "name": "should_strip_auth",
+      "kind": "method",
+      "signature": "should_strip_auth(self, old_url: str, new_url: str) -> bool",
+      "line": 154,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin.resolve_redirects",
+      "name": "resolve_redirects",
+      "kind": "method",
+      "signature": "resolve_redirects(self, resp: Response, req: PreparedRequest, stream: bool = False, timeout: _t.TimeoutType = None, verify: _t.VerifyType = True, cert: _t.CertType = None, proxies: dict[str, str] | None = None, yield_requests: bool = False, **adapter_kwargs: Any,) -> Generator[Response, None, None]",
+      "line": 186,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin.rebuild_auth",
+      "name": "rebuild_auth",
+      "kind": "method",
+      "signature": "rebuild_auth(self, prepared_request: PreparedRequest, response: Response) -> None",
+      "line": 309,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin.rebuild_proxies",
+      "name": "rebuild_proxies",
+      "kind": "method",
+      "signature": "rebuild_proxies(self, prepared_request: PreparedRequest, proxies: dict[str, str] | None,) -> dict[str, str]",
+      "line": 334,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "SessionRedirectMixin.rebuild_method",
+      "name": "rebuild_method",
+      "kind": "method",
+      "signature": "rebuild_method(self, prepared_request: PreparedRequest, response: Response) -> None",
+      "line": 370,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session",
+      "name": "Session",
+      "kind": "class",
+      "signature": "class Session(SessionRedirectMixin)",
+      "line": 395,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.prepare_request",
+      "name": "prepare_request",
+      "kind": "method",
+      "signature": "prepare_request(self, request: Request) -> PreparedRequest",
+      "line": 511,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.request",
+      "name": "request",
+      "kind": "method",
+      "signature": "request(self, method: str, url: _t.UriType, params: _t.ParamsType = None, data: _t.DataType = None, headers: _t.HeadersType = None, cookies: RequestsCookieJar | CookieJar | dict[str, str] | None = None, files: _t.FilesType = None, auth: _t.AuthType = None, timeout: _t.TimeoutType = None, allow_redirects: bool = True, proxies: dict[str, str] | None = None, hooks: _t.HooksInputType | None = None, stream: bool | None = None, verify: _t.VerifyType | None = None, cert: _t.CertType = None, json: _t.JsonType = None,) -> Response",
+      "line": 557,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.get",
+      "name": "get",
+      "kind": "method",
+      "signature": "get(self, url: _t.UriType, params: _t.ParamsType = None, **kwargs: Unpack[_t.GetKwargs],) -> Response",
+      "line": 655,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.options",
+      "name": "options",
+      "kind": "method",
+      "signature": "options(self, url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response",
+      "line": 673,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.head",
+      "name": "head",
+      "kind": "method",
+      "signature": "head(self, url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response",
+      "line": 684,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.post",
+      "name": "post",
+      "kind": "method",
+      "signature": "post(self, url: _t.UriType, data: _t.DataType = None, json: _t.JsonType = None, **kwargs: Unpack[_t.PostKwargs],) -> Response",
+      "line": 695,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.put",
+      "name": "put",
+      "kind": "method",
+      "signature": "put(self, url: _t.UriType, data: _t.DataType = None, **kwargs: Unpack[_t.DataKwargs]) -> Response",
+      "line": 714,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.patch",
+      "name": "patch",
+      "kind": "method",
+      "signature": "patch(self, url: _t.UriType, data: _t.DataType = None, **kwargs: Unpack[_t.DataKwargs]) -> Response",
+      "line": 728,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.delete",
+      "name": "delete",
+      "kind": "method",
+      "signature": "delete(self, url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) -> Response",
+      "line": 742,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.send",
+      "name": "send",
+      "kind": "method",
+      "signature": "send(self, request: PreparedRequest, **kwargs: Any) -> Response",
+      "line": 752,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.merge_environment_settings",
+      "name": "merge_environment_settings",
+      "kind": "method",
+      "signature": "merge_environment_settings(self, url: str, proxies: dict[str, str] | None, stream: bool | None, verify: _t.VerifyType | None, cert: _t.CertType,) -> dict[str, Any]",
+      "line": 831,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.get_adapter",
+      "name": "get_adapter",
+      "kind": "method",
+      "signature": "get_adapter(self, url: str) -> BaseAdapter",
+      "line": 870,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.close",
+      "name": "close",
+      "kind": "method",
+      "signature": "close(self) -> None",
+      "line": 883,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "Session.mount",
+      "name": "mount",
+      "kind": "method",
+      "signature": "mount(self, prefix: str, adapter: BaseAdapter) -> None",
+      "line": 888,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "sessions",
+      "qualname": "session",
+      "name": "session",
+      "kind": "function",
+      "signature": "session() -> Session",
+      "line": 908,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "structures",
+      "qualname": "CaseInsensitiveDict",
+      "name": "CaseInsensitiveDict",
+      "kind": "class",
+      "signature": "class CaseInsensitiveDict(MutableMapping[str, _VT], Generic[_VT])",
+      "line": 20,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "structures",
+      "qualname": "CaseInsensitiveDict.lower_items",
+      "name": "lower_items",
+      "kind": "method",
+      "signature": "lower_items(self) -> Iterator[tuple[str, _VT]]",
+      "line": 76,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "structures",
+      "qualname": "CaseInsensitiveDict.copy",
+      "name": "copy",
+      "kind": "method",
+      "signature": "copy(self) -> CaseInsensitiveDict[_VT]",
+      "line": 89,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "structures",
+      "qualname": "LookupDict",
+      "name": "LookupDict",
+      "kind": "class",
+      "signature": "class LookupDict(dict[str, _VT])",
+      "line": 96,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": false
+    },
+    {
+      "module": "structures",
+      "qualname": "LookupDict.get",
+      "name": "get",
+      "kind": "method",
+      "signature": "get(self, key: str, default: None = None) -> _VT | None",
+      "line": 124,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "structures",
+      "qualname": "LookupDict.get",
+      "name": "get",
+      "kind": "method",
+      "signature": "get(self, key: str, default: _D | _VT) -> _D | _VT",
+      "line": 127,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "structures",
+      "qualname": "LookupDict.get",
+      "name": "get",
+      "kind": "method",
+      "signature": "get(self, key: str, default: _D | None = None) -> _VT | _D | None",
+      "line": 129,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "proxy_bypass_registry",
+      "name": "proxy_bypass_registry",
+      "kind": "function",
+      "signature": "proxy_bypass_registry(host: str) -> bool",
+      "line": 99,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "proxy_bypass",
+      "name": "proxy_bypass",
+      "kind": "function",
+      "signature": "proxy_bypass(host: str) -> bool",
+      "line": 137,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "dict_to_sequence",
+      "name": "dict_to_sequence",
+      "kind": "function",
+      "signature": "dict_to_sequence(d: _t.SupportsItems[Any, Any] | Iterable[tuple[Any, Any]],) -> Iterable[tuple[Any, Any]]",
+      "line": 149,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "super_len",
+      "name": "super_len",
+      "kind": "function",
+      "signature": "super_len(o: Any) -> int",
+      "line": 160,
+      "decorators": [],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "get_netrc_auth",
+      "name": "get_netrc_auth",
+      "kind": "function",
+      "signature": "get_netrc_auth(url: _t.UriType, raise_errors: bool = False) -> tuple[str, str] | None",
+      "line": 231,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "guess_filename",
+      "name": "guess_filename",
+      "kind": "function",
+      "signature": "guess_filename(obj: Any) -> str | None",
+      "line": 283,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "extract_zipped_paths",
+      "name": "extract_zipped_paths",
+      "kind": "function",
+      "signature": "extract_zipped_paths(path: str) -> str",
+      "line": 290,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "atomic_open",
+      "name": "atomic_open",
+      "kind": "function",
+      "signature": "atomic_open(filename: str) -> Generator[BufferedWriter, None, None]",
+      "line": 329,
+      "decorators": [
+        "contextlib.contextmanager"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "from_key_val_list",
+      "name": "from_key_val_list",
+      "kind": "function",
+      "signature": "from_key_val_list(value: Mapping[Any, Any] | Iterable[tuple[Any, Any]] | None,) -> dict[Any, Any] | None",
+      "line": 341,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "to_key_val_list",
+      "name": "to_key_val_list",
+      "kind": "function",
+      "signature": "to_key_val_list(value: None) -> None",
+      "line": 371,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "to_key_val_list",
+      "name": "to_key_val_list",
+      "kind": "function",
+      "signature": "to_key_val_list(value: _t.SupportsItems[_KT, _VT] | Iterable[tuple[_KT, _VT]],) -> list[tuple[_KT, _VT]]",
+      "line": 373,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "to_key_val_list",
+      "name": "to_key_val_list",
+      "kind": "function",
+      "signature": "to_key_val_list(value: _t.SupportsItems[_KT, _VT] | Iterable[tuple[_KT, _VT]] | None,) -> list[tuple[_KT, _VT]] | None",
+      "line": 376,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "parse_list_header",
+      "name": "parse_list_header",
+      "kind": "function",
+      "signature": "parse_list_header(value: str) -> list[str]",
+      "line": 408,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "parse_dict_header",
+      "name": "parse_dict_header",
+      "kind": "function",
+      "signature": "parse_dict_header(value: str) -> dict[str, str | None]",
+      "line": 440,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "unquote_header_value",
+      "name": "unquote_header_value",
+      "kind": "function",
+      "signature": "unquote_header_value(value: str, is_filename: bool = False) -> str",
+      "line": 475,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "dict_from_cookiejar",
+      "name": "dict_from_cookiejar",
+      "kind": "function",
+      "signature": "dict_from_cookiejar(cj: CookieJar) -> dict[str, str | None]",
+      "line": 500,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "add_dict_to_cookiejar",
+      "name": "add_dict_to_cookiejar",
+      "kind": "function",
+      "signature": "add_dict_to_cookiejar(cj: CookieJar, cookie_dict: dict[str, str]) -> CookieJar",
+      "line": 511,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "get_encodings_from_content",
+      "name": "get_encodings_from_content",
+      "kind": "function",
+      "signature": "get_encodings_from_content(content: str) -> list[str]",
+      "line": 522,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "get_encoding_from_headers",
+      "name": "get_encoding_from_headers",
+      "kind": "function",
+      "signature": "get_encoding_from_headers(headers: CaseInsensitiveDict[str]) -> str | None",
+      "line": 569,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "stream_decode_response_unicode",
+      "name": "stream_decode_response_unicode",
+      "kind": "function",
+      "signature": "stream_decode_response_unicode(iterator: Iterable[bytes], r: Response) -> Generator[str | bytes, None, None]",
+      "line": 594,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "iter_slices",
+      "name": "iter_slices",
+      "kind": "function",
+      "signature": "iter_slices(string: bytes, slice_length: int | None) -> Generator[bytes, None, None]",
+      "line": 614,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "iter_slices",
+      "name": "iter_slices",
+      "kind": "function",
+      "signature": "iter_slices(string: str, slice_length: int | None) -> Generator[str, None, None]",
+      "line": 618,
+      "decorators": [
+        "overload"
+      ],
+      "has_docstring": false,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "iter_slices",
+      "name": "iter_slices",
+      "kind": "function",
+      "signature": "iter_slices(string: bytes | str, slice_length: int | None) -> Generator[bytes | str, None, None]",
+      "line": 621,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "get_unicode_from_response",
+      "name": "get_unicode_from_response",
+      "kind": "function",
+      "signature": "get_unicode_from_response(r: Response) -> str | bytes | None",
+      "line": 633,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "unquote_unreserved",
+      "name": "unquote_unreserved",
+      "kind": "function",
+      "signature": "unquote_unreserved(uri: str) -> str",
+      "line": 680,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "requote_uri",
+      "name": "requote_uri",
+      "kind": "function",
+      "signature": "requote_uri(uri: str) -> str",
+      "line": 704,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "address_in_network",
+      "name": "address_in_network",
+      "kind": "function",
+      "signature": "address_in_network(ip: str, net: str) -> bool",
+      "line": 726,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "dotted_netmask",
+      "name": "dotted_netmask",
+      "kind": "function",
+      "signature": "dotted_netmask(mask: int) -> str",
+      "line": 741,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "is_ipv4_address",
+      "name": "is_ipv4_address",
+      "kind": "function",
+      "signature": "is_ipv4_address(string_ip: str) -> bool",
+      "line": 752,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "is_valid_cidr",
+      "name": "is_valid_cidr",
+      "kind": "function",
+      "signature": "is_valid_cidr(string_network: str) -> bool",
+      "line": 763,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "set_environ",
+      "name": "set_environ",
+      "kind": "function",
+      "signature": "set_environ(env_name: str, value: str | None) -> Generator[None, None, None]",
+      "line": 788,
+      "decorators": [
+        "contextlib.contextmanager"
+      ],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "should_bypass_proxies",
+      "name": "should_bypass_proxies",
+      "kind": "function",
+      "signature": "should_bypass_proxies(url: str, no_proxy: str | None) -> bool",
+      "line": 810,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "get_environ_proxies",
+      "name": "get_environ_proxies",
+      "kind": "function",
+      "signature": "get_environ_proxies(url: str, no_proxy: str | None = None) -> dict[str, str]",
+      "line": 873,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "select_proxy",
+      "name": "select_proxy",
+      "kind": "function",
+      "signature": "select_proxy(url: str, proxies: dict[str, str] | None) -> str | None",
+      "line": 885,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "resolve_proxies",
+      "name": "resolve_proxies",
+      "kind": "function",
+      "signature": "resolve_proxies(request: Request | PreparedRequest, proxies: dict[str, str] | None, trust_env: bool = True,) -> dict[str, str]",
+      "line": 911,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "default_user_agent",
+      "name": "default_user_agent",
+      "kind": "function",
+      "signature": "default_user_agent(name: str = \"python-requests\") -> str",
+      "line": 942,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "default_headers",
+      "name": "default_headers",
+      "kind": "function",
+      "signature": "default_headers() -> CaseInsensitiveDict[str]",
+      "line": 951,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "parse_header_links",
+      "name": "parse_header_links",
+      "kind": "function",
+      "signature": "parse_header_links(value: str) -> list[dict[str, str]]",
+      "line": 965,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "guess_json_utf",
+      "name": "guess_json_utf",
+      "kind": "function",
+      "signature": "guess_json_utf(data: bytes) -> str | None",
+      "line": 1008,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "prepend_scheme_if_needed",
+      "name": "prepend_scheme_if_needed",
+      "kind": "function",
+      "signature": "prepend_scheme_if_needed(url: str, new_scheme: str) -> str",
+      "line": 1040,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "get_auth_from_url",
+      "name": "get_auth_from_url",
+      "kind": "function",
+      "signature": "get_auth_from_url(url: str) -> tuple[str, str]",
+      "line": 1070,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "check_header_validity",
+      "name": "check_header_validity",
+      "kind": "function",
+      "signature": "check_header_validity(header: tuple[str | bytes, str | bytes]) -> None",
+      "line": 1087,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "urldefragauth",
+      "name": "urldefragauth",
+      "kind": "function",
+      "signature": "urldefragauth(url: str) -> str",
+      "line": 1122,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    },
+    {
+      "module": "utils",
+      "qualname": "rewind_body",
+      "name": "rewind_body",
+      "kind": "function",
+      "signature": "rewind_body(prepared_request: PreparedRequest) -> None",
+      "line": 1139,
+      "decorators": [],
+      "has_docstring": true,
+      "annotated": true
+    }
+  ],
+  "module_api": [
+    {
+      "module": "__init__",
+      "public_functions": 1,
+      "public_classes": 0,
+      "public_methods": 0,
+      "public_items": 1
+    },
+    {
+      "module": "_internal_utils",
+      "public_functions": 2,
+      "public_classes": 0,
+      "public_methods": 0,
+      "public_items": 2
+    },
+    {
+      "module": "_types",
+      "public_functions": 1,
+      "public_classes": 7,
+      "public_methods": 2,
+      "public_items": 10
+    },
+    {
+      "module": "adapters",
+      "public_functions": 1,
+      "public_classes": 2,
+      "public_methods": 14,
+      "public_items": 17
+    },
+    {
+      "module": "api",
+      "public_functions": 8,
+      "public_classes": 0,
+      "public_methods": 0,
+      "public_items": 8
+    },
+    {
+      "module": "auth",
+      "public_functions": 0,
+      "public_classes": 4,
+      "public_methods": 4,
+      "public_items": 8
+    },
+    {
+      "module": "cookies",
+      "public_functions": 9,
+      "public_classes": 4,
+      "public_methods": 31,
+      "public_items": 44
+    },
+    {
+      "module": "exceptions",
+      "public_functions": 0,
+      "public_classes": 25,
+      "public_methods": 0,
+      "public_items": 25
+    },
+    {
+      "module": "help",
+      "public_functions": 2,
+      "public_classes": 0,
+      "public_methods": 0,
+      "public_items": 2
+    },
+    {
+      "module": "hooks",
+      "public_functions": 2,
+      "public_classes": 0,
+      "public_methods": 0,
+      "public_items": 2
+    },
+    {
+      "module": "models",
+      "public_functions": 0,
+      "public_classes": 5,
+      "public_methods": 31,
+      "public_items": 36
+    },
+    {
+      "module": "sessions",
+      "public_functions": 3,
+      "public_classes": 2,
+      "public_methods": 21,
+      "public_items": 26
+    },
+    {
+      "module": "structures",
+      "public_functions": 0,
+      "public_classes": 2,
+      "public_methods": 5,
+      "public_items": 7
+    },
+    {
+      "module": "utils",
+      "public_functions": 44,
+      "public_classes": 0,
+      "public_methods": 0,
+      "public_items": 44
+    }
+  ],
+  "raise_sites": [
+    {
+      "file": "adapters.py",
+      "line": 67,
+      "function": "SOCKSProxyManager",
+      "exception": "InvalidSchema",
+      "message": "Missing dependencies for SOCKS support."
+    },
+    {
+      "file": "adapters.py",
+      "line": 151,
+      "function": "BaseAdapter.send",
+      "exception": "NotImplementedError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 155,
+      "function": "BaseAdapter.close",
+      "exception": "NotImplementedError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 332,
+      "function": "HTTPAdapter.cert_verify",
+      "exception": "OSError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 356,
+      "function": "HTTPAdapter.cert_verify",
+      "exception": "OSError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 361,
+      "function": "HTTPAdapter.cert_verify",
+      "exception": "OSError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 491,
+      "function": "HTTPAdapter.get_connection_with_tls_context",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 496,
+      "function": "HTTPAdapter.get_connection_with_tls_context",
+      "exception": "InvalidProxyURL",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 541,
+      "function": "HTTPAdapter.get_connection",
+      "exception": "InvalidProxyURL",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 666,
+      "function": "HTTPAdapter.send",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 686,
+      "function": "HTTPAdapter.send",
+      "exception": "ValueError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 711,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 717,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectTimeout",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 720,
+      "function": "HTTPAdapter.send",
+      "exception": "RetryError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 723,
+      "function": "HTTPAdapter.send",
+      "exception": "ProxyError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 727,
+      "function": "HTTPAdapter.send",
+      "exception": "SSLError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 729,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 732,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 735,
+      "function": "HTTPAdapter.send",
+      "exception": "ProxyError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 740,
+      "function": "HTTPAdapter.send",
+      "exception": "SSLError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 742,
+      "function": "HTTPAdapter.send",
+      "exception": "ReadTimeout",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 744,
+      "function": "HTTPAdapter.send",
+      "exception": "InvalidHeader",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 746,
+      "function": "HTTPAdapter.send",
+      "exception": "re-raise",
+      "message": ""
+    },
+    {
+      "file": "auth.py",
+      "line": 82,
+      "function": "AuthBase.__call__",
+      "exception": "NotImplementedError",
+      "message": "Auth hooks must be callable."
+    },
+    {
+      "file": "cookies.py",
+      "line": 91,
+      "function": "MockRequest.add_header",
+      "exception": "NotImplementedError",
+      "message": "Cookie headers should be added with add_unredirected_header()"
+    },
+    {
+      "file": "cookies.py",
+      "line": 421,
+      "function": "RequestsCookieJar._find",
+      "exception": "KeyError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 444,
+      "function": "RequestsCookieJar._find_no_duplicates",
+      "exception": "CookieConflictError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 452,
+      "function": "RequestsCookieJar._find_no_duplicates",
+      "exception": "KeyError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 518,
+      "function": "create_cookie",
+      "exception": "TypeError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 539,
+      "function": "morsel_to_cookie",
+      "exception": "TypeError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 614,
+      "function": "merge_cookies",
+      "exception": "ValueError",
+      "message": "You can only merge into CookieJar"
+    },
+    {
+      "file": "models.py",
+      "line": 196,
+      "function": "RequestEncodingMixin._encode_files",
+      "exception": "ValueError",
+      "message": "Files must be provided."
+    },
+    {
+      "file": "models.py",
+      "line": 198,
+      "function": "RequestEncodingMixin._encode_files",
+      "exception": "ValueError",
+      "message": "Data must not be a string."
+    },
+    {
+      "file": "models.py",
+      "line": 264,
+      "function": "RequestHooksMixin.register_hook",
+      "exception": "ValueError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 478,
+      "function": "PreparedRequest._get_idna_encoded_host",
+      "exception": "UnicodeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 511,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 514,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "MissingSchema",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 520,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 530,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": "URL has an invalid label."
+    },
+    {
+      "file": "models.py",
+      "line": 532,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": "URL has an invalid label."
+    },
+    {
+      "file": "models.py",
+      "line": 594,
+      "function": "PreparedRequest.prepare_body",
+      "exception": "InvalidJSONError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 621,
+      "function": "PreparedRequest.prepare_body",
+      "exception": "NotImplementedError",
+      "message": "Streamed bodies and files are mutually exclusive."
+    },
+    {
+      "file": "models.py",
+      "line": 939,
+      "function": "Response.iter_content.generate",
+      "exception": "ChunkedEncodingError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 941,
+      "function": "Response.iter_content.generate",
+      "exception": "ContentDecodingError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 943,
+      "function": "Response.iter_content.generate",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 945,
+      "function": "Response.iter_content.generate",
+      "exception": "RequestsSSLError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 957,
+      "function": "Response.iter_content",
+      "exception": "StreamConsumedError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 959,
+      "function": "Response.iter_content",
+      "exception": "TypeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 1037,
+      "function": "Response.content",
+      "exception": "RuntimeError",
+      "message": "The content for this response was already consumed"
+    },
+    {
+      "file": "models.py",
+      "line": 1113,
+      "function": "Response.json",
+      "exception": "RequestsJSONDecodeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 1120,
+      "function": "Response.json",
+      "exception": "RequestsJSONDecodeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 1167,
+      "function": "Response.raise_for_status",
+      "exception": "HTTPError",
+      "message": ""
+    },
+    {
+      "file": "sessions.py",
+      "line": 217,
+      "function": "SessionRedirectMixin.resolve_redirects",
+      "exception": "TooManyRedirects",
+      "message": ""
+    },
+    {
+      "file": "sessions.py",
+      "line": 768,
+      "function": "Session.send",
+      "exception": "ValueError",
+      "message": "You can only send PreparedRequests."
+    },
+    {
+      "file": "sessions.py",
+      "line": 881,
+      "function": "Session.get_adapter",
+      "exception": "InvalidSchema",
+      "message": ""
+    },
+    {
+      "file": "structures.py",
+      "line": 114,
+      "function": "LookupDict.__getattr__",
+      "exception": "AttributeError",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 276,
+      "function": "get_netrc_auth",
+      "exception": "re-raise",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 338,
+      "function": "atomic_open",
+      "exception": "re-raise",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 365,
+      "function": "from_key_val_list",
+      "exception": "ValueError",
+      "message": "cannot encode objects that are not 2-tuples"
+    },
+    {
+      "file": "utils.py",
+      "line": 399,
+      "function": "to_key_val_list",
+      "exception": "ValueError",
+      "message": "cannot encode objects that are not 2-tuples"
+    },
+    {
+      "file": "utils.py",
+      "line": 693,
+      "function": "unquote_unreserved",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 1109,
+      "function": "_validate_header_part",
+      "exception": "InvalidHeader",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 1116,
+      "function": "_validate_header_part",
+      "exception": "InvalidHeader",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 1151,
+      "function": "rewind_body",
+      "exception": "UnrewindableBodyError",
+      "message": "An error occurred when rewinding request body for redirect."
+    },
+    {
+      "file": "utils.py",
+      "line": 1155,
+      "function": "rewind_body",
+      "exception": "UnrewindableBodyError",
+      "message": "Unable to rewind request body for redirect."
+    }
+  ],
+  "cross_check": {
+    "fields": {
+      "files": {
+        "ast": 19,
+        "libcst": 19,
+        "match": true
+      },
+      "lines": {
+        "ast": 6385,
+        "libcst": 6385,
+        "match": true
+      },
+      "classes": {
+        "ast": 52,
+        "libcst": 52,
+        "match": true
+      },
+      "functions": {
+        "ast": 267,
+        "libcst": 267,
+        "match": true
+      },
+      "raise_sites": {
+        "ast": 65,
+        "libcst": 65,
+        "match": true
+      },
+      "catch_handlers": {
+        "ast": 81,
+        "libcst": 81,
+        "match": true
+      },
+      "warning_sites": {
+        "ast": 9,
+        "libcst": 9,
+        "match": true
+      }
+    },
+    "raise_by_module_match": true,
+    "raise_by_exception_match": true,
+    "all_match": true
+  }
+}

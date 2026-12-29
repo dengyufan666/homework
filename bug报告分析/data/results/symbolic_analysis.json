@@ -1,0 +1,319 @@
+{
+  "requests_version": "2.34.2",
+  "engine": "z3-solver",
+  "z3_version": "5.5.0",
+  "summary": {
+    "total": 13,
+    "verified": 13
+  },
+  "prepare_url": {
+    "target": "requests.models.PreparedRequest.prepare_url",
+    "source_location": "models.py:481",
+    "method": "布尔抽象 + Z3 可满足性判定（SAT/UNSAT）",
+    "variables": [
+      {
+        "name": "colon",
+        "meaning": "URL 字符串中含冒号 ':'"
+      },
+      {
+        "name": "http_prefix",
+        "meaning": "url.lower().startswith('http') 为真"
+      },
+      {
+        "name": "scheme",
+        "meaning": "parse_url(url) 返回的 scheme 非空"
+      },
+      {
+        "name": "host",
+        "meaning": "parse_url(url) 返回的 host 非空"
+      },
+      {
+        "name": "ascii_host",
+        "meaning": "host 全部为 ASCII 字符（unicode_is_ascii）"
+      },
+      {
+        "name": "wildcard_label",
+        "meaning": "host 以 '*' 或 '.' 开头"
+      },
+      {
+        "name": "idna_ok",
+        "meaning": "非 ASCII host 经 IDNA 编码成功（未抛 UnicodeError）"
+      }
+    ],
+    "assumptions": [
+      {
+        "formula": "scheme → colon",
+        "meaning": "parse_url 只有在 URL 含 ':' 时才可能解析出 scheme"
+      },
+      {
+        "formula": "colon ∧ http_prefix → scheme",
+        "meaning": "含冒号且以 http 开头的 URL，urlparse 一定给出 http/https 等 scheme"
+      }
+    ],
+    "outcomes": [
+      {
+        "name": "early_return",
+        "formula": "colon ∧ ¬http_prefix",
+        "meaning": "非 HTTP scheme 提前返回，不抛异常"
+      },
+      {
+        "name": "missing_schema",
+        "formula": "¬early_return ∧ ¬scheme",
+        "meaning": "raise MissingSchema（No scheme supplied）"
+      },
+      {
+        "name": "invalid_url_host",
+        "formula": "¬early_return ∧ scheme ∧ ¬host",
+        "meaning": "raise InvalidURL（No host supplied）"
+      },
+      {
+        "name": "invalid_url_label",
+        "formula": "¬early_return ∧ scheme ∧ host ∧ [（¬ascii ∧ ¬idna_ok）∨（ascii ∧ wildcard）]",
+        "meaning": "raise InvalidURL（URL has an invalid label）"
+      },
+      {
+        "name": "success",
+        "formula": "¬early_return ∧ scheme ∧ host ∧ ¬bad_label",
+        "meaning": "URL 校验通过，继续后续准备流程"
+      }
+    ],
+    "checks": [
+      {
+        "id": "P1",
+        "name": "MissingSchema 路径可达",
+        "kind": "reachability",
+        "expected": "sat",
+        "result": "sat",
+        "verified": true,
+        "witness": {
+          "colon": false,
+          "http_prefix": false,
+          "scheme": false,
+          "host": true,
+          "ascii_host": true,
+          "wildcard_label": false,
+          "idna_ok": true
+        },
+        "interpretation": "无冒号的裸域名（如 example.com/api）不会提前返回，scheme 为空，触发 MissingSchema。"
+      },
+      {
+        "id": "P2",
+        "name": "含冒号的 URL 永不触发 MissingSchema",
+        "kind": "invariant",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "只要 URL 含 ':'：若是 http 前缀则 scheme 必存在；否则提前返回。因此 MissingSchema 只可能出现在无冒号的 URL 上。"
+      },
+      {
+        "id": "P3",
+        "name": "无冒号 URL 不会命中 InvalidURL（No host）",
+        "kind": "invariant",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "scheme → colon，所以无冒号时先命中 MissingSchema，轮不到 host 判空；解释了“忘写 https://”时用户看到的总是不带协议的报错。"
+      },
+      {
+        "id": "P4",
+        "name": "MissingSchema 与 InvalidURL 互斥",
+        "kind": "mutual_exclusion",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "源码按 if 顺序抛出并立即退出，两条异常路径不相交。"
+      },
+      {
+        "id": "P5",
+        "name": "非 HTTP scheme 提前返回后不抛异常",
+        "kind": "invariant",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "mailto:、data: 等非 HTTP scheme 走 early return，不参与后续校验，也不会抛 URL 相关异常。"
+      },
+      {
+        "id": "P6",
+        "name": "InvalidURL（invalid label）路径可达",
+        "kind": "reachability",
+        "expected": "sat",
+        "result": "sat",
+        "verified": true,
+        "witness": {
+          "colon": true,
+          "http_prefix": true,
+          "scheme": true,
+          "host": true,
+          "ascii_host": false,
+          "wildcard_label": false,
+          "idna_ok": false
+        },
+        "interpretation": "ASCII 主机名以 '*' 或 '.' 开头（wildcard_label）即触发 InvalidURL；非 ASCII 主机名 IDNA 失败同样触发。"
+      },
+      {
+        "id": "P7",
+        "name": "正常 URL（success）路径可达",
+        "kind": "reachability",
+        "expected": "sat",
+        "result": "sat",
+        "verified": true,
+        "witness": {
+          "colon": true,
+          "http_prefix": true,
+          "scheme": true,
+          "host": true,
+          "ascii_host": true,
+          "wildcard_label": false,
+          "idna_ok": true
+        },
+        "interpretation": "含冒号、http 前缀、scheme/host 非空且主机名合法的 URL 通过前置校验。"
+      },
+      {
+        "id": "P8",
+        "name": "五条路径两两互斥且穷尽全部取值",
+        "kind": "partition",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "在两条语义假设下，任意布尔赋值恰好落入 early_return / MissingSchema / InvalidURL(host) / InvalidURL(label) / success 之一，说明抽象模型没有遗漏分支。"
+      }
+    ],
+    "summary": {
+      "total": 8,
+      "verified": 8,
+      "sat_checks": 3,
+      "unsat_checks": 5
+    }
+  },
+  "no_proxy": {
+    "target": "requests.utils.should_bypass_proxies",
+    "source_location": "utils.py:810",
+    "method": "Z3 字符串理论（String / SuffixOf / Contains / ForAll）",
+    "scope": "仅建模 no_proxy 主机名列表匹配（无端口，忽略 IPv4 CIDR 分支与 proxy_bypass 的系统回退）",
+    "rule": "e = entry.lstrip('.'); match(host, entry) = (host == e) ∨ host.endswith('.' + e)",
+    "checks": [
+      {
+        "id": "S1",
+        "name": "no_proxy='*' 不匹配任何不含 '*' 的非空主机名",
+        "kind": "invariant",
+        "formula": "∀host: Length(host) > 0 ∧ ¬Contains(host, '*') → ¬match(host, '*')",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "源码没有实现 '*' 通配语义：e='*' 时只有 host 恰为 '*' 或以 '.*' 结尾才匹配，普通域名永远不命中。这正是 issue 中“设置 NO_PROXY=* 仍然走代理”的根因。"
+      },
+      {
+        "id": "S2",
+        "name": "前导点写法等价：'.example.com' 与 'example.com' 对所有主机名匹配结果相同",
+        "kind": "equivalence",
+        "formula": "∀host: match(host, '.example.com') == match(host, 'example.com')",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "由于源码先做 host.lstrip('.')，两种写法被归一化为同一条规则，用户无需纠结前导点。"
+      },
+      {
+        "id": "S3",
+        "name": "仅子串包含 example.com 的相似域名不会被误匹配",
+        "kind": "counterexample",
+        "formula": "∃host: Contains(host, 'example.com') ∧ ¬match(host, 'example.com')",
+        "expected": "sat",
+        "result": "sat",
+        "verified": true,
+        "witness": {
+          "host": "Aexample.com"
+        },
+        "interpretation": "点边界保证规则只匹配 example.com 本身或其子域，不会把 notexample.com、example.com.evil.org 之类的相似域名当成子域绕过代理。"
+      },
+      {
+        "id": "S4",
+        "name": "修复方案验证：显式支持 '*' 后所有非空主机名均匹配",
+        "kind": "patch_verification",
+        "formula": "∀host: Length(host) > 0 → match_fixed(host, '*')",
+        "expected": "unsat",
+        "result": "unsat",
+        "verified": true,
+        "witness": null,
+        "interpretation": "若在循环前增加 `if '*' in no_proxy_hosts: return True`，则 'NO_PROXY=*' 的期望语义成立；Z3 证明修复后公式对任意非空主机名恒真。"
+      },
+      {
+        "id": "S5",
+        "name": "修复前同一公式存在反例",
+        "kind": "counterexample",
+        "formula": "∃host: Length(host) > 0 ∧ ¬match(host, '*')",
+        "expected": "sat",
+        "result": "sat",
+        "verified": true,
+        "witness": {
+          "host": "A*"
+        },
+        "interpretation": "修复前存在大量反例主机名（求解器给出其中一个），与 S4 形成对照，说明该修复不是空改动。"
+      }
+    ],
+    "concrete_cases": [
+      {
+        "host": "example.com",
+        "entry": "example.com",
+        "expected": true,
+        "actual": true,
+        "ok": true,
+        "note": "完全相等"
+      },
+      {
+        "host": "sub.example.com",
+        "entry": "example.com",
+        "expected": true,
+        "actual": true,
+        "ok": true,
+        "note": "子域后缀匹配"
+      },
+      {
+        "host": "sub.example.com",
+        "entry": ".example.com",
+        "expected": true,
+        "actual": true,
+        "ok": true,
+        "note": "前导点被 lstrip 后等价"
+      },
+      {
+        "host": "notexample.com",
+        "entry": "example.com",
+        "expected": false,
+        "actual": false,
+        "ok": true,
+        "note": "仅字符串包含、无点边界，不匹配"
+      },
+      {
+        "host": "example.com.evil.org",
+        "entry": "example.com",
+        "expected": false,
+        "actual": false,
+        "ok": true,
+        "note": "后缀不是 .example.com，不匹配"
+      },
+      {
+        "host": "example.com",
+        "entry": "*",
+        "expected": false,
+        "actual": false,
+        "ok": true,
+        "note": "通配符未实现，不匹配"
+      }
+    ],
+    "summary": {
+      "total": 5,
+      "verified": 5,
+      "sat_checks": 2,
+      "unsat_checks": 3,
+      "concrete_cases": 6,
+      "concrete_ok": 6
+    }
+  }
+}

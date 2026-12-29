@@ -1,0 +1,54 @@
+Source path:... C:\Users\dengyufan\AppData\Local\Doubao\User Data\sandbox_runtime\bases\443d029cf52a32ab98529bf54f395ce1\python\Lib\site-packages\requests\sessions.py
+Starting var:.. self = <requests.sessions.Session object at 0x00000188275936F0>
+Starting var:.. method = 'get'
+Starting var:.. url = 'http://127.0.0.1:60746/ok'
+Starting var:.. params = None
+Starting var:.. data = None
+Starting var:.. headers = None
+Starting var:.. cookies = None
+Starting var:.. files = None
+Starting var:.. auth = None
+Starting var:.. timeout = 5
+Starting var:.. allow_redirects = True
+Starting var:.. proxies = None
+Starting var:.. hooks = None
+Starting var:.. stream = None
+Starting var:.. verify = None
+Starting var:.. cert = None
+Starting var:.. json = None
+13:08:21.936662 call       557     def request(
+13:08:22.190124 line       619         if isinstance(url, bytes):
+13:08:22.205386 line       623         req = Request(
+13:08:22.216443 line       624             method=method.upper(),
+13:08:22.225028 line       625             url=url,
+13:08:22.241139 line       626             headers=headers,
+13:08:22.258292 line       627             files=files,
+13:08:22.269813 line       628             data=data or {},
+13:08:22.284453 line       629             json=json,
+13:08:22.303694 line       630             params=params or {},
+13:08:22.327394 line       631             auth=auth,
+13:08:22.347936 line       632             cookies=cookies,
+13:08:22.365504 line       633             hooks=hooks,
+13:08:22.382646 line       623         req = Request(
+New var:....... req = <Request [GET]>
+13:08:22.399249 line       635         prep = self.prepare_request(req)
+New var:....... prep = <PreparedRequest [GET]>
+13:08:23.121934 line       637         assert _is_prepared(prep)
+13:08:23.159302 line       639         proxies = proxies or {}
+Modified var:.. proxies = {}
+13:08:23.177591 line       641         settings = self.merge_environment_settings(
+13:08:23.209931 line       642             prep.url, proxies, stream, verify, cert
+13:08:23.228771 line       641         settings = self.merge_environment_settings(
+New var:....... settings = {'proxies': OrderedDict(), 'stream': False, 'verify': True, 'cert': None}
+13:08:23.244520 line       647             "timeout": timeout,
+13:08:23.282801 line       648             "allow_redirects": allow_redirects,
+13:08:23.298971 line       646         send_kwargs = {
+New var:....... send_kwargs = {'timeout': 5, 'allow_redirects': True}
+13:08:23.315865 line       650         send_kwargs.update(settings)
+Modified var:.. send_kwargs = {'timeout': 5, 'allow_redirects': True...': False, 'verify': True, 'cert': None}
+13:08:23.350805 line       651         resp = self.send(prep, **send_kwargs)
+New var:....... resp = <Response [200]>
+13:08:23.386709 line       653         return resp
+13:08:23.403041 return     653         return resp
+Return value:.. <Response [200]>
+Elapsed time: 00:00:01.478823

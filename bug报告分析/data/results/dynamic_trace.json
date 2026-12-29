@@ -1,0 +1,820 @@
+{
+  "requests_version": "2.34.2",
+  "tracer": "sys.settrace（调用聚合）+ pysnooper（关键函数逐行日志）",
+  "summary": {
+    "scenario_count": 4,
+    "total_calls": 697,
+    "total_exception_events": 23,
+    "modules_seen": [
+      "_internal_utils",
+      "_types",
+      "adapters",
+      "api",
+      "cookies",
+      "exceptions",
+      "hooks",
+      "models",
+      "sessions",
+      "structures",
+      "utils"
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "成功请求（GET /ok）",
+      "output": "HTTP 200，正文 2 字节",
+      "outcome_exception": null,
+      "calls": 216,
+      "unique_function_count": 88,
+      "unique_functions": [
+        "get",
+        "request",
+        "Session.__init__",
+        "default_headers",
+        "default_user_agent",
+        "CaseInsensitiveDict.__init__",
+        "CaseInsensitiveDict.__setitem__",
+        "default_hooks",
+        "cookiejar_from_dict",
+        "RequestsCookieJar.__iter__",
+        "HTTPAdapter.__init__",
+        "BaseAdapter.__init__",
+        "HTTPAdapter.init_poolmanager",
+        "Session.mount",
+        "Session.__enter__",
+        "Session.request",
+        "Request.__init__",
+        "Session.prepare_request",
+        "merge_cookies",
+        "RequestsCookieJar.update",
+        "get_netrc_auth",
+        "get_netrc_auth.<locals>.<genexpr>",
+        "PreparedRequest.__init__",
+        "merge_setting",
+        "to_key_val_list",
+        "CaseInsensitiveDict.__len__",
+        "CaseInsensitiveDict.__iter__",
+        "CaseInsensitiveDict.__iter__.<locals>.<genexpr>",
+        "CaseInsensitiveDict.__getitem__",
+        "merge_hooks",
+        "PreparedRequest.prepare",
+        "PreparedRequest.prepare_method",
+        "to_native_string",
+        "PreparedRequest.prepare_url",
+        "unicode_is_ascii",
+        "RequestEncodingMixin._encode_params",
+        "requote_uri",
+        "unquote_unreserved",
+        "PreparedRequest.prepare_headers",
+        "check_header_validity",
+        "_validate_header_part",
+        "PreparedRequest.prepare_cookies",
+        "get_cookie_header",
+        "MockRequest.__init__",
+        "is_prepared",
+        "MockRequest.get_new_headers",
+        "PreparedRequest.prepare_body",
+        "PreparedRequest.prepare_content_length",
+        "PreparedRequest.prepare_auth",
+        "get_auth_from_url",
+        "PreparedRequest.prepare_hooks",
+        "RequestHooksMixin.register_hook",
+        "RequestHooksMixin.register_hook.<locals>.<genexpr>",
+        "Session.merge_environment_settings",
+        "get_environ_proxies",
+        "should_bypass_proxies",
+        "should_bypass_proxies.<locals>.get_proxy",
+        "is_ipv4_address",
+        "should_bypass_proxies.<locals>.<genexpr>",
+        "is_valid_cidr",
+        "Session.send",
+        "Session.get_adapter",
+        "HTTPAdapter.send",
+        "HTTPAdapter.get_connection_with_tls_context",
+        "select_proxy",
+        "HTTPAdapter.build_connection_pool_key_attributes",
+        "_urllib3_request_context",
+        "HTTPAdapter.cert_verify",
+        "HTTPAdapter.request_url",
+        "RequestEncodingMixin.path_url",
+        "HTTPAdapter.add_headers",
+        "HTTPAdapter.build_response",
+        "Response.__init__",
+        "get_encoding_from_headers",
+        "_parse_content_type_header",
+        "extract_cookies_to_jar",
+        "MockResponse.__init__",
+        "MockResponse.info",
+        "dispatch_hook",
+        "SessionRedirectMixin.resolve_redirects",
+        "SessionRedirectMixin.get_redirect_target",
+        "Response.is_redirect",
+        "Response.content",
+        "Response.iter_content",
+        "Response.iter_content.<locals>.generate",
+        "Session.__exit__",
+        "Session.close",
+        "HTTPAdapter.close"
+      ],
+      "module_calls": {
+        "structures": 71,
+        "utils": 39,
+        "cookies": 26,
+        "models": 22,
+        "sessions": 21,
+        "adapters": 16,
+        "_types": 9,
+        "_internal_utils": 6,
+        "hooks": 4,
+        "api": 2
+      },
+      "modules_involved": 10,
+      "exception_events": [
+        {
+          "file": "utils.py",
+          "line": 1080,
+          "function": "get_auth_from_url",
+          "exception": "TypeError"
+        },
+        {
+          "file": "utils.py",
+          "line": 837,
+          "function": "should_bypass_proxies.<locals>.<genexpr>",
+          "exception": "GeneratorExit"
+        },
+        {
+          "file": "structures.py",
+          "line": 65,
+          "function": "CaseInsensitiveDict.__getitem__",
+          "exception": "KeyError"
+        },
+        {
+          "file": "models.py",
+          "line": 937,
+          "function": "Response.iter_content.<locals>.generate",
+          "exception": "StopIteration"
+        }
+      ]
+    },
+    {
+      "name": "404 响应并调用 raise_for_status",
+      "output": "HTTP 404，raise_for_status 抛出 HTTPError",
+      "outcome_exception": "HTTPError",
+      "calls": 217,
+      "unique_function_count": 90,
+      "unique_functions": [
+        "get",
+        "request",
+        "Session.__init__",
+        "default_headers",
+        "default_user_agent",
+        "CaseInsensitiveDict.__init__",
+        "CaseInsensitiveDict.__setitem__",
+        "default_hooks",
+        "cookiejar_from_dict",
+        "RequestsCookieJar.__iter__",
+        "HTTPAdapter.__init__",
+        "BaseAdapter.__init__",
+        "HTTPAdapter.init_poolmanager",
+        "Session.mount",
+        "Session.__enter__",
+        "Session.request",
+        "Request.__init__",
+        "Session.prepare_request",
+        "merge_cookies",
+        "RequestsCookieJar.update",
+        "get_netrc_auth",
+        "get_netrc_auth.<locals>.<genexpr>",
+        "PreparedRequest.__init__",
+        "merge_setting",
+        "to_key_val_list",
+        "CaseInsensitiveDict.__len__",
+        "CaseInsensitiveDict.__iter__",
+        "CaseInsensitiveDict.__iter__.<locals>.<genexpr>",
+        "CaseInsensitiveDict.__getitem__",
+        "merge_hooks",
+        "PreparedRequest.prepare",
+        "PreparedRequest.prepare_method",
+        "to_native_string",
+        "PreparedRequest.prepare_url",
+        "unicode_is_ascii",
+        "RequestEncodingMixin._encode_params",
+        "requote_uri",
+        "unquote_unreserved",
+        "PreparedRequest.prepare_headers",
+        "check_header_validity",
+        "_validate_header_part",
+        "PreparedRequest.prepare_cookies",
+        "get_cookie_header",
+        "MockRequest.__init__",
+        "is_prepared",
+        "MockRequest.get_new_headers",
+        "PreparedRequest.prepare_body",
+        "PreparedRequest.prepare_content_length",
+        "PreparedRequest.prepare_auth",
+        "get_auth_from_url",
+        "PreparedRequest.prepare_hooks",
+        "RequestHooksMixin.register_hook",
+        "RequestHooksMixin.register_hook.<locals>.<genexpr>",
+        "Session.merge_environment_settings",
+        "get_environ_proxies",
+        "should_bypass_proxies",
+        "should_bypass_proxies.<locals>.get_proxy",
+        "is_ipv4_address",
+        "should_bypass_proxies.<locals>.<genexpr>",
+        "is_valid_cidr",
+        "Session.send",
+        "Session.get_adapter",
+        "HTTPAdapter.send",
+        "HTTPAdapter.get_connection_with_tls_context",
+        "select_proxy",
+        "HTTPAdapter.build_connection_pool_key_attributes",
+        "_urllib3_request_context",
+        "HTTPAdapter.cert_verify",
+        "HTTPAdapter.request_url",
+        "RequestEncodingMixin.path_url",
+        "HTTPAdapter.add_headers",
+        "HTTPAdapter.build_response",
+        "Response.__init__",
+        "get_encoding_from_headers",
+        "_parse_content_type_header",
+        "extract_cookies_to_jar",
+        "MockResponse.__init__",
+        "MockResponse.info",
+        "dispatch_hook",
+        "SessionRedirectMixin.resolve_redirects",
+        "SessionRedirectMixin.get_redirect_target",
+        "Response.is_redirect",
+        "Response.content",
+        "Response.iter_content",
+        "Response.iter_content.<locals>.generate",
+        "Session.__exit__",
+        "Session.close",
+        "HTTPAdapter.close",
+        "Response.raise_for_status",
+        "RequestException.__init__"
+      ],
+      "module_calls": {
+        "structures": 71,
+        "utils": 39,
+        "cookies": 26,
+        "models": 22,
+        "sessions": 21,
+        "adapters": 16,
+        "_types": 9,
+        "_internal_utils": 6,
+        "hooks": 4,
+        "api": 2,
+        "exceptions": 1
+      },
+      "modules_involved": 11,
+      "exception_events": [
+        {
+          "file": "utils.py",
+          "line": 1080,
+          "function": "get_auth_from_url",
+          "exception": "TypeError"
+        },
+        {
+          "file": "utils.py",
+          "line": 837,
+          "function": "should_bypass_proxies.<locals>.<genexpr>",
+          "exception": "GeneratorExit"
+        },
+        {
+          "file": "structures.py",
+          "line": 65,
+          "function": "CaseInsensitiveDict.__getitem__",
+          "exception": "KeyError"
+        },
+        {
+          "file": "models.py",
+          "line": 937,
+          "function": "Response.iter_content.<locals>.generate",
+          "exception": "StopIteration"
+        },
+        {
+          "file": "models.py",
+          "line": 1167,
+          "function": "Response.raise_for_status",
+          "exception": "HTTPError"
+        }
+      ]
+    },
+    {
+      "name": "缺少协议的非法 URL",
+      "output": "抛出 MissingSchema",
+      "outcome_exception": "MissingSchema",
+      "calls": 83,
+      "unique_function_count": 38,
+      "unique_functions": [
+        "get",
+        "request",
+        "Session.__init__",
+        "default_headers",
+        "default_user_agent",
+        "CaseInsensitiveDict.__init__",
+        "CaseInsensitiveDict.__setitem__",
+        "default_hooks",
+        "cookiejar_from_dict",
+        "RequestsCookieJar.__iter__",
+        "HTTPAdapter.__init__",
+        "BaseAdapter.__init__",
+        "HTTPAdapter.init_poolmanager",
+        "Session.mount",
+        "Session.__enter__",
+        "Session.request",
+        "Request.__init__",
+        "Session.prepare_request",
+        "merge_cookies",
+        "RequestsCookieJar.update",
+        "get_netrc_auth",
+        "get_netrc_auth.<locals>.<genexpr>",
+        "PreparedRequest.__init__",
+        "merge_setting",
+        "to_key_val_list",
+        "CaseInsensitiveDict.__len__",
+        "CaseInsensitiveDict.__iter__",
+        "CaseInsensitiveDict.__iter__.<locals>.<genexpr>",
+        "CaseInsensitiveDict.__getitem__",
+        "merge_hooks",
+        "PreparedRequest.prepare",
+        "PreparedRequest.prepare_method",
+        "to_native_string",
+        "PreparedRequest.prepare_url",
+        "RequestException.__init__",
+        "Session.__exit__",
+        "Session.close",
+        "HTTPAdapter.close"
+      ],
+      "module_calls": {
+        "structures": 31,
+        "sessions": 12,
+        "utils": 10,
+        "cookies": 10,
+        "adapters": 8,
+        "models": 5,
+        "hooks": 3,
+        "api": 2,
+        "_internal_utils": 1,
+        "exceptions": 1
+      },
+      "modules_involved": 10,
+      "exception_events": [
+        {
+          "file": "models.py",
+          "line": 514,
+          "function": "PreparedRequest.prepare_url",
+          "exception": "MissingSchema"
+        },
+        {
+          "file": "models.py",
+          "line": 439,
+          "function": "PreparedRequest.prepare",
+          "exception": "MissingSchema"
+        },
+        {
+          "file": "sessions.py",
+          "line": 541,
+          "function": "Session.prepare_request",
+          "exception": "MissingSchema"
+        },
+        {
+          "file": "sessions.py",
+          "line": 635,
+          "function": "Session.request",
+          "exception": "MissingSchema"
+        },
+        {
+          "file": "api.py",
+          "line": 71,
+          "function": "request",
+          "exception": "MissingSchema"
+        },
+        {
+          "file": "api.py",
+          "line": 87,
+          "function": "get",
+          "exception": "MissingSchema"
+        }
+      ]
+    },
+    {
+      "name": "连接被拒绝（本机空闲端口）",
+      "output": "抛出 ConnectionError",
+      "outcome_exception": "ConnectionError",
+      "calls": 181,
+      "unique_function_count": 75,
+      "unique_functions": [
+        "get",
+        "request",
+        "Session.__init__",
+        "default_headers",
+        "default_user_agent",
+        "CaseInsensitiveDict.__init__",
+        "CaseInsensitiveDict.__setitem__",
+        "default_hooks",
+        "cookiejar_from_dict",
+        "RequestsCookieJar.__iter__",
+        "HTTPAdapter.__init__",
+        "BaseAdapter.__init__",
+        "HTTPAdapter.init_poolmanager",
+        "Session.mount",
+        "Session.__enter__",
+        "Session.request",
+        "Request.__init__",
+        "Session.prepare_request",
+        "merge_cookies",
+        "RequestsCookieJar.update",
+        "get_netrc_auth",
+        "get_netrc_auth.<locals>.<genexpr>",
+        "PreparedRequest.__init__",
+        "merge_setting",
+        "to_key_val_list",
+        "CaseInsensitiveDict.__len__",
+        "CaseInsensitiveDict.__iter__",
+        "CaseInsensitiveDict.__iter__.<locals>.<genexpr>",
+        "CaseInsensitiveDict.__getitem__",
+        "merge_hooks",
+        "PreparedRequest.prepare",
+        "PreparedRequest.prepare_method",
+        "to_native_string",
+        "PreparedRequest.prepare_url",
+        "unicode_is_ascii",
+        "RequestEncodingMixin._encode_params",
+        "requote_uri",
+        "unquote_unreserved",
+        "PreparedRequest.prepare_headers",
+        "check_header_validity",
+        "_validate_header_part",
+        "PreparedRequest.prepare_cookies",
+        "get_cookie_header",
+        "MockRequest.__init__",
+        "is_prepared",
+        "MockRequest.get_new_headers",
+        "PreparedRequest.prepare_body",
+        "PreparedRequest.prepare_content_length",
+        "PreparedRequest.prepare_auth",
+        "get_auth_from_url",
+        "PreparedRequest.prepare_hooks",
+        "RequestHooksMixin.register_hook",
+        "RequestHooksMixin.register_hook.<locals>.<genexpr>",
+        "Session.merge_environment_settings",
+        "get_environ_proxies",
+        "should_bypass_proxies",
+        "should_bypass_proxies.<locals>.get_proxy",
+        "is_ipv4_address",
+        "should_bypass_proxies.<locals>.<genexpr>",
+        "is_valid_cidr",
+        "Session.send",
+        "Session.get_adapter",
+        "HTTPAdapter.send",
+        "HTTPAdapter.get_connection_with_tls_context",
+        "select_proxy",
+        "HTTPAdapter.build_connection_pool_key_attributes",
+        "_urllib3_request_context",
+        "HTTPAdapter.cert_verify",
+        "HTTPAdapter.request_url",
+        "RequestEncodingMixin.path_url",
+        "HTTPAdapter.add_headers",
+        "RequestException.__init__",
+        "Session.__exit__",
+        "Session.close",
+        "HTTPAdapter.close"
+      ],
+      "module_calls": {
+        "structures": 63,
+        "utils": 37,
+        "sessions": 19,
+        "adapters": 15,
+        "models": 15,
+        "cookies": 14,
+        "_internal_utils": 6,
+        "_types": 6,
+        "hooks": 3,
+        "api": 2,
+        "exceptions": 1
+      },
+      "modules_involved": 11,
+      "exception_events": [
+        {
+          "file": "utils.py",
+          "line": 1080,
+          "function": "get_auth_from_url",
+          "exception": "TypeError"
+        },
+        {
+          "file": "utils.py",
+          "line": 837,
+          "function": "should_bypass_proxies.<locals>.<genexpr>",
+          "exception": "GeneratorExit"
+        },
+        {
+          "file": "adapters.py",
+          "line": 696,
+          "function": "HTTPAdapter.send",
+          "exception": "MaxRetryError"
+        },
+        {
+          "file": "adapters.py",
+          "line": 729,
+          "function": "HTTPAdapter.send",
+          "exception": "ConnectionError"
+        },
+        {
+          "file": "sessions.py",
+          "line": 784,
+          "function": "Session.send",
+          "exception": "ConnectionError"
+        },
+        {
+          "file": "sessions.py",
+          "line": 651,
+          "function": "Session.request",
+          "exception": "ConnectionError"
+        },
+        {
+          "file": "api.py",
+          "line": 71,
+          "function": "request",
+          "exception": "ConnectionError"
+        },
+        {
+          "file": "api.py",
+          "line": 87,
+          "function": "get",
+          "exception": "ConnectionError"
+        }
+      ]
+    }
+  ],
+  "pysnooper": {
+    "version": "1.2.3",
+    "targets": [
+      "sessions.Session.request",
+      "models.PreparedRequest.prepare_url",
+      "models.Response.raise_for_status"
+    ],
+    "log_dir": "data/results/pysnooper_logs",
+    "summary": {
+      "scenarios": 4,
+      "logs_written": 9,
+      "total_events": 192,
+      "total_exception_events": 4
+    },
+    "scenarios": [
+      {
+        "name": "成功请求（GET /ok）",
+        "targets": [
+          {
+            "target": "sessions.Session.request",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s1_ok__request.log",
+            "events": {
+              "call": 1,
+              "line": 25,
+              "return": 1,
+              "exception": 0
+            },
+            "total_events": 27,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": ".. <Response [200]>",
+            "elapsed": "00:00:01.709122",
+            "call_ended_by_exception": false
+          },
+          {
+            "target": "models.PreparedRequest.prepare_url",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s1_ok__prepare_url.log",
+            "events": {
+              "call": 1,
+              "line": 22,
+              "return": 1,
+              "exception": 0
+            },
+            "total_events": 24,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": ".. None",
+            "elapsed": "00:00:00.734183",
+            "call_ended_by_exception": false
+          },
+          {
+            "target": "models.Response.raise_for_status",
+            "executed": false,
+            "log_file": "",
+            "events": {
+              "call": 0,
+              "line": 0,
+              "return": 0,
+              "exception": 0
+            },
+            "total_events": 0,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": "",
+            "elapsed": "",
+            "call_ended_by_exception": false
+          }
+        ],
+        "total_events": 51,
+        "exception_count": 0
+      },
+      {
+        "name": "404 响应并调用 raise_for_status",
+        "targets": [
+          {
+            "target": "sessions.Session.request",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s2_404__request.log",
+            "events": {
+              "call": 1,
+              "line": 25,
+              "return": 1,
+              "exception": 0
+            },
+            "total_events": 27,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": ".. <Response [404]>",
+            "elapsed": "00:00:01.668923",
+            "call_ended_by_exception": false
+          },
+          {
+            "target": "models.PreparedRequest.prepare_url",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s2_404__prepare_url.log",
+            "events": {
+              "call": 1,
+              "line": 22,
+              "return": 1,
+              "exception": 0
+            },
+            "total_events": 24,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": ".. None",
+            "elapsed": "00:00:00.696766",
+            "call_ended_by_exception": false
+          },
+          {
+            "target": "models.Response.raise_for_status",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s2_404__raise_for_status.log",
+            "events": {
+              "call": 1,
+              "line": 8,
+              "return": 0,
+              "exception": 1
+            },
+            "total_events": 10,
+            "exception_events": [
+              {
+                "line": 1167,
+                "source": "raise HTTPError(http_error_msg, response=self)"
+              }
+            ],
+            "exception_type": "HTTPError",
+            "return_value": "",
+            "elapsed": "00:00:00.263928",
+            "call_ended_by_exception": true
+          }
+        ],
+        "total_events": 61,
+        "exception_count": 1
+      },
+      {
+        "name": "缺少协议的非法 URL",
+        "targets": [
+          {
+            "target": "sessions.Session.request",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s3_invalid_url__request.log",
+            "events": {
+              "call": 1,
+              "line": 14,
+              "return": 0,
+              "exception": 1
+            },
+            "total_events": 16,
+            "exception_events": [
+              {
+                "line": 635,
+                "source": "prep = self.prepare_request(req)"
+              }
+            ],
+            "exception_type": "MissingSchema",
+            "return_value": "",
+            "elapsed": "00:00:01.032200",
+            "call_ended_by_exception": true
+          },
+          {
+            "target": "models.PreparedRequest.prepare_url",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s3_invalid_url__prepare_url.log",
+            "events": {
+              "call": 1,
+              "line": 12,
+              "return": 0,
+              "exception": 1
+            },
+            "total_events": 14,
+            "exception_events": [
+              {
+                "line": 514,
+                "source": "raise MissingSchema("
+              }
+            ],
+            "exception_type": "MissingSchema",
+            "return_value": "",
+            "elapsed": "00:00:00.402305",
+            "call_ended_by_exception": true
+          },
+          {
+            "target": "models.Response.raise_for_status",
+            "executed": false,
+            "log_file": "",
+            "events": {
+              "call": 0,
+              "line": 0,
+              "return": 0,
+              "exception": 0
+            },
+            "total_events": 0,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": "",
+            "elapsed": "",
+            "call_ended_by_exception": false
+          }
+        ],
+        "total_events": 30,
+        "exception_count": 2
+      },
+      {
+        "name": "连接被拒绝（本机空闲端口）",
+        "targets": [
+          {
+            "target": "sessions.Session.request",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s4_refused__request.log",
+            "events": {
+              "call": 1,
+              "line": 24,
+              "return": 0,
+              "exception": 1
+            },
+            "total_events": 26,
+            "exception_events": [
+              {
+                "line": 651,
+                "source": "resp = self.send(prep, **send_kwargs)"
+              }
+            ],
+            "exception_type": "ConnectionError",
+            "return_value": "",
+            "elapsed": "00:00:03.667914",
+            "call_ended_by_exception": true
+          },
+          {
+            "target": "models.PreparedRequest.prepare_url",
+            "executed": true,
+            "log_file": "data/results/pysnooper_logs/s4_refused__prepare_url.log",
+            "events": {
+              "call": 1,
+              "line": 22,
+              "return": 1,
+              "exception": 0
+            },
+            "total_events": 24,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": ".. None",
+            "elapsed": "00:00:00.669065",
+            "call_ended_by_exception": false
+          },
+          {
+            "target": "models.Response.raise_for_status",
+            "executed": false,
+            "log_file": "",
+            "events": {
+              "call": 0,
+              "line": 0,
+              "return": 0,
+              "exception": 0
+            },
+            "total_events": 0,
+            "exception_events": [],
+            "exception_type": null,
+            "return_value": "",
+            "elapsed": "",
+            "call_ended_by_exception": false
+          }
+        ],
+        "total_events": 50,
+        "exception_count": 1
+      }
+    ]
+  }
+}

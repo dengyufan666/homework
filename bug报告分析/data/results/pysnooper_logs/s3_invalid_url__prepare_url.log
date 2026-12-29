@@ -1,0 +1,28 @@
+    Source path:... C:\Users\dengyufan\AppData\Local\Doubao\User Data\sandbox_runtime\bases\443d029cf52a32ab98529bf54f395ce1\python\Lib\site-packages\requests\models.py
+    Starting var:.. self = <PreparedRequest [GET]>
+    Starting var:.. url = 'example.com/api'
+    Starting var:.. params = OrderedDict()
+    13:08:25.800344 call       481     def prepare_url(
+    13:08:25.822132 line       492         if isinstance(url, bytes):
+    13:08:25.838368 line       495             url = str(url)
+    13:08:25.853854 line       498         url = url.lstrip()
+    13:08:25.876290 line       503         if ":" in url and not url.lower().startswith("http"):
+    13:08:25.891135 line       508         try:
+    13:08:25.908791 line       509             scheme, auth, host, port, path, query, fragment = parse_url(url)
+    New var:....... scheme = None
+    New var:....... auth = None
+    New var:....... host = 'example.com'
+    New var:....... port = None
+    New var:....... path = '/api'
+    New var:....... query = None
+    New var:....... fragment = None
+    13:08:25.925016 line       513         if not scheme:
+    13:08:26.042951 line       514             raise MissingSchema(
+    13:08:26.057262 line       515                 f"Invalid URL {url!r}: No scheme supplied. "
+    13:08:26.072390 line       516                 f"Perhaps you meant https://{url}?"
+    13:08:26.084499 line       515                 f"Invalid URL {url!r}: No scheme supplied. "
+    13:08:26.098378 line       514             raise MissingSchema(
+    13:08:26.112478 exception  514             raise MissingSchema(
+    Exception:..... requests.exceptions.MissingSchema: Inv...haps you meant https://example.com/api?
+    Call ended by exception
+    Elapsed time: 00:00:00.360280

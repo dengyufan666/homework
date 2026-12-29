@@ -1,0 +1,2166 @@
+{
+  "overview": {
+    "repo": "psf/requests",
+    "analyzed_at": "2026-12-29T05:07:43.573888+00:00",
+    "issue_count": 4208,
+    "pr_count": 3042,
+    "pr_ratio": 41.96,
+    "first_created": "2011-02-14T10:35:25+00:00",
+    "last_created": "2026-12-19T23:21:01+00:00",
+    "open_count": 179,
+    "closed_count": 4029,
+    "open_rate": 4.25,
+    "closed_rate": 95.75,
+    "state_reason": {
+      "completed": 3824,
+      "not_planned": 171,
+      "duplicate": 34
+    },
+    "not_planned_rate": 4.24,
+    "labeled_count": 520,
+    "labeled_rate": 12.36,
+    "bug_label_count": 130,
+    "bug_label_rate": 3.09,
+    "author_count": 3304,
+    "total_comments": 22498,
+    "empty_body_count": 71,
+    "empty_body_rate": 1.69
+  },
+  "yearly": [
+    {
+      "year": 2011,
+      "created": 192,
+      "closed": 192,
+      "open": 0,
+      "closed_rate": 100.0,
+      "median_resolution_days": 5.98,
+      "pct_within_30d": 71.88,
+      "bug_label_count": 8,
+      "avg_comments": 5.22
+    },
+    {
+      "year": 2012,
+      "created": 379,
+      "closed": 379,
+      "open": 0,
+      "closed_rate": 100.0,
+      "median_resolution_days": 12.98,
+      "pct_within_30d": 64.12,
+      "bug_label_count": 30,
+      "avg_comments": 6.85
+    },
+    {
+      "year": 2013,
+      "created": 393,
+      "closed": 392,
+      "open": 1,
+      "closed_rate": 99.75,
+      "median_resolution_days": 1.37,
+      "pct_within_30d": 80.61,
+      "bug_label_count": 25,
+      "avg_comments": 8.18
+    },
+    {
+      "year": 2014,
+      "created": 333,
+      "closed": 323,
+      "open": 10,
+      "closed_rate": 97.0,
+      "median_resolution_days": 0.66,
+      "pct_within_30d": 76.47,
+      "bug_label_count": 14,
+      "avg_comments": 7.88
+    },
+    {
+      "year": 2015,
+      "created": 365,
+      "closed": 361,
+      "open": 4,
+      "closed_rate": 98.9,
+      "median_resolution_days": 0.21,
+      "pct_within_30d": 81.44,
+      "bug_label_count": 14,
+      "avg_comments": 7.6
+    },
+    {
+      "year": 2016,
+      "created": 386,
+      "closed": 382,
+      "open": 4,
+      "closed_rate": 98.96,
+      "median_resolution_days": 0.14,
+      "pct_within_30d": 86.13,
+      "bug_label_count": 17,
+      "avg_comments": 7.05
+    },
+    {
+      "year": 2017,
+      "created": 432,
+      "closed": 425,
+      "open": 7,
+      "closed_rate": 98.38,
+      "median_resolution_days": 0.25,
+      "pct_within_30d": 84.0,
+      "bug_label_count": 6,
+      "avg_comments": 5.69
+    },
+    {
+      "year": 2018,
+      "created": 318,
+      "closed": 306,
+      "open": 12,
+      "closed_rate": 96.23,
+      "median_resolution_days": 0.5,
+      "pct_within_30d": 83.33,
+      "bug_label_count": 6,
+      "avg_comments": 3.31
+    },
+    {
+      "year": 2019,
+      "created": 238,
+      "closed": 211,
+      "open": 27,
+      "closed_rate": 88.66,
+      "median_resolution_days": 106.79,
+      "pct_within_30d": 41.23,
+      "bug_label_count": 2,
+      "avg_comments": 3.29
+    },
+    {
+      "year": 2020,
+      "created": 266,
+      "closed": 247,
+      "open": 19,
+      "closed_rate": 92.86,
+      "median_resolution_days": 0.78,
+      "pct_within_30d": 84.62,
+      "bug_label_count": 0,
+      "avg_comments": 2.85
+    },
+    {
+      "year": 2021,
+      "created": 196,
+      "closed": 181,
+      "open": 15,
+      "closed_rate": 92.35,
+      "median_resolution_days": 0.38,
+      "pct_within_30d": 81.22,
+      "bug_label_count": 4,
+      "avg_comments": 3.06
+    },
+    {
+      "year": 2022,
+      "created": 189,
+      "closed": 169,
+      "open": 20,
+      "closed_rate": 89.42,
+      "median_resolution_days": 0.15,
+      "pct_within_30d": 86.98,
+      "bug_label_count": 3,
+      "avg_comments": 2.89
+    },
+    {
+      "year": 2023,
+      "created": 165,
+      "closed": 163,
+      "open": 2,
+      "closed_rate": 98.79,
+      "median_resolution_days": 0.23,
+      "pct_within_30d": 86.5,
+      "bug_label_count": 1,
+      "avg_comments": 2.78
+    },
+    {
+      "year": 2024,
+      "created": 131,
+      "closed": 125,
+      "open": 6,
+      "closed_rate": 95.42,
+      "median_resolution_days": 0.11,
+      "pct_within_30d": 84.0,
+      "bug_label_count": 0,
+      "avg_comments": 2.8
+    },
+    {
+      "year": 2025,
+      "created": 104,
+      "closed": 96,
+      "open": 8,
+      "closed_rate": 92.31,
+      "median_resolution_days": 0.05,
+      "pct_within_30d": 80.21,
+      "bug_label_count": 0,
+      "avg_comments": 2.44
+    },
+    {
+      "year": 2026,
+      "created": 121,
+      "closed": 77,
+      "open": 44,
+      "closed_rate": 63.64,
+      "median_resolution_days": 0.12,
+      "pct_within_30d": 97.4,
+      "bug_label_count": 0,
+      "avg_comments": 2.42
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2011-02",
+      "count": 7
+    },
+    {
+      "month": "2011-03",
+      "count": 4
+    },
+    {
+      "month": "2011-04",
+      "count": 6
+    },
+    {
+      "month": "2011-05",
+      "count": 16
+    },
+    {
+      "month": "2011-06",
+      "count": 25
+    },
+    {
+      "month": "2011-07",
+      "count": 4
+    },
+    {
+      "month": "2011-08",
+      "count": 23
+    },
+    {
+      "month": "2011-09",
+      "count": 18
+    },
+    {
+      "month": "2011-10",
+      "count": 34
+    },
+    {
+      "month": "2011-11",
+      "count": 34
+    },
+    {
+      "month": "2011-12",
+      "count": 21
+    },
+    {
+      "month": "2012-01",
+      "count": 41
+    },
+    {
+      "month": "2012-02",
+      "count": 34
+    },
+    {
+      "month": "2012-03",
+      "count": 36
+    },
+    {
+      "month": "2012-04",
+      "count": 18
+    },
+    {
+      "month": "2012-05",
+      "count": 37
+    },
+    {
+      "month": "2012-06",
+      "count": 31
+    },
+    {
+      "month": "2012-07",
+      "count": 19
+    },
+    {
+      "month": "2012-08",
+      "count": 32
+    },
+    {
+      "month": "2012-09",
+      "count": 19
+    },
+    {
+      "month": "2012-10",
+      "count": 26
+    },
+    {
+      "month": "2012-11",
+      "count": 33
+    },
+    {
+      "month": "2012-12",
+      "count": 53
+    },
+    {
+      "month": "2013-01",
+      "count": 30
+    },
+    {
+      "month": "2013-02",
+      "count": 36
+    },
+    {
+      "month": "2013-03",
+      "count": 28
+    },
+    {
+      "month": "2013-04",
+      "count": 25
+    },
+    {
+      "month": "2013-05",
+      "count": 34
+    },
+    {
+      "month": "2013-06",
+      "count": 24
+    },
+    {
+      "month": "2013-07",
+      "count": 35
+    },
+    {
+      "month": "2013-08",
+      "count": 33
+    },
+    {
+      "month": "2013-09",
+      "count": 48
+    },
+    {
+      "month": "2013-10",
+      "count": 37
+    },
+    {
+      "month": "2013-11",
+      "count": 24
+    },
+    {
+      "month": "2013-12",
+      "count": 39
+    },
+    {
+      "month": "2014-01",
+      "count": 33
+    },
+    {
+      "month": "2014-02",
+      "count": 19
+    },
+    {
+      "month": "2014-03",
+      "count": 34
+    },
+    {
+      "month": "2014-04",
+      "count": 26
+    },
+    {
+      "month": "2014-05",
+      "count": 31
+    },
+    {
+      "month": "2014-06",
+      "count": 21
+    },
+    {
+      "month": "2014-07",
+      "count": 23
+    },
+    {
+      "month": "2014-08",
+      "count": 22
+    },
+    {
+      "month": "2014-09",
+      "count": 37
+    },
+    {
+      "month": "2014-10",
+      "count": 38
+    },
+    {
+      "month": "2014-11",
+      "count": 30
+    },
+    {
+      "month": "2014-12",
+      "count": 19
+    },
+    {
+      "month": "2015-01",
+      "count": 27
+    },
+    {
+      "month": "2015-02",
+      "count": 21
+    },
+    {
+      "month": "2015-03",
+      "count": 31
+    },
+    {
+      "month": "2015-04",
+      "count": 43
+    },
+    {
+      "month": "2015-05",
+      "count": 22
+    },
+    {
+      "month": "2015-06",
+      "count": 30
+    },
+    {
+      "month": "2015-07",
+      "count": 28
+    },
+    {
+      "month": "2015-08",
+      "count": 34
+    },
+    {
+      "month": "2015-09",
+      "count": 22
+    },
+    {
+      "month": "2015-10",
+      "count": 38
+    },
+    {
+      "month": "2015-11",
+      "count": 37
+    },
+    {
+      "month": "2015-12",
+      "count": 32
+    },
+    {
+      "month": "2016-01",
+      "count": 19
+    },
+    {
+      "month": "2016-02",
+      "count": 25
+    },
+    {
+      "month": "2016-03",
+      "count": 30
+    },
+    {
+      "month": "2016-04",
+      "count": 33
+    },
+    {
+      "month": "2016-05",
+      "count": 34
+    },
+    {
+      "month": "2016-06",
+      "count": 28
+    },
+    {
+      "month": "2016-07",
+      "count": 34
+    },
+    {
+      "month": "2016-08",
+      "count": 47
+    },
+    {
+      "month": "2016-09",
+      "count": 33
+    },
+    {
+      "month": "2016-10",
+      "count": 26
+    },
+    {
+      "month": "2016-11",
+      "count": 42
+    },
+    {
+      "month": "2016-12",
+      "count": 35
+    },
+    {
+      "month": "2017-01",
+      "count": 30
+    },
+    {
+      "month": "2017-02",
+      "count": 34
+    },
+    {
+      "month": "2017-03",
+      "count": 36
+    },
+    {
+      "month": "2017-04",
+      "count": 32
+    },
+    {
+      "month": "2017-05",
+      "count": 73
+    },
+    {
+      "month": "2017-06",
+      "count": 42
+    },
+    {
+      "month": "2017-07",
+      "count": 20
+    },
+    {
+      "month": "2017-08",
+      "count": 41
+    },
+    {
+      "month": "2017-09",
+      "count": 35
+    },
+    {
+      "month": "2017-10",
+      "count": 30
+    },
+    {
+      "month": "2017-11",
+      "count": 36
+    },
+    {
+      "month": "2017-12",
+      "count": 23
+    },
+    {
+      "month": "2018-01",
+      "count": 41
+    },
+    {
+      "month": "2018-02",
+      "count": 25
+    },
+    {
+      "month": "2018-03",
+      "count": 31
+    },
+    {
+      "month": "2018-04",
+      "count": 37
+    },
+    {
+      "month": "2018-05",
+      "count": 32
+    },
+    {
+      "month": "2018-06",
+      "count": 24
+    },
+    {
+      "month": "2018-07",
+      "count": 25
+    },
+    {
+      "month": "2018-08",
+      "count": 15
+    },
+    {
+      "month": "2018-09",
+      "count": 22
+    },
+    {
+      "month": "2018-10",
+      "count": 24
+    },
+    {
+      "month": "2018-11",
+      "count": 17
+    },
+    {
+      "month": "2018-12",
+      "count": 25
+    },
+    {
+      "month": "2019-01",
+      "count": 20
+    },
+    {
+      "month": "2019-02",
+      "count": 25
+    },
+    {
+      "month": "2019-03",
+      "count": 25
+    },
+    {
+      "month": "2019-04",
+      "count": 23
+    },
+    {
+      "month": "2019-05",
+      "count": 21
+    },
+    {
+      "month": "2019-06",
+      "count": 13
+    },
+    {
+      "month": "2019-07",
+      "count": 16
+    },
+    {
+      "month": "2019-08",
+      "count": 24
+    },
+    {
+      "month": "2019-09",
+      "count": 19
+    },
+    {
+      "month": "2019-10",
+      "count": 16
+    },
+    {
+      "month": "2019-11",
+      "count": 21
+    },
+    {
+      "month": "2019-12",
+      "count": 15
+    },
+    {
+      "month": "2020-01",
+      "count": 21
+    },
+    {
+      "month": "2020-02",
+      "count": 14
+    },
+    {
+      "month": "2020-03",
+      "count": 23
+    },
+    {
+      "month": "2020-04",
+      "count": 22
+    },
+    {
+      "month": "2020-05",
+      "count": 23
+    },
+    {
+      "month": "2020-06",
+      "count": 30
+    },
+    {
+      "month": "2020-07",
+      "count": 19
+    },
+    {
+      "month": "2020-08",
+      "count": 24
+    },
+    {
+      "month": "2020-09",
+      "count": 27
+    },
+    {
+      "month": "2020-10",
+      "count": 26
+    },
+    {
+      "month": "2020-11",
+      "count": 19
+    },
+    {
+      "month": "2020-12",
+      "count": 18
+    },
+    {
+      "month": "2021-01",
+      "count": 20
+    },
+    {
+      "month": "2021-02",
+      "count": 15
+    },
+    {
+      "month": "2021-03",
+      "count": 14
+    },
+    {
+      "month": "2021-04",
+      "count": 16
+    },
+    {
+      "month": "2021-05",
+      "count": 19
+    },
+    {
+      "month": "2021-06",
+      "count": 15
+    },
+    {
+      "month": "2021-07",
+      "count": 23
+    },
+    {
+      "month": "2021-08",
+      "count": 13
+    },
+    {
+      "month": "2021-09",
+      "count": 14
+    },
+    {
+      "month": "2021-10",
+      "count": 15
+    },
+    {
+      "month": "2021-11",
+      "count": 12
+    },
+    {
+      "month": "2021-12",
+      "count": 20
+    },
+    {
+      "month": "2022-01",
+      "count": 19
+    },
+    {
+      "month": "2022-02",
+      "count": 13
+    },
+    {
+      "month": "2022-03",
+      "count": 17
+    },
+    {
+      "month": "2022-04",
+      "count": 17
+    },
+    {
+      "month": "2022-05",
+      "count": 14
+    },
+    {
+      "month": "2022-06",
+      "count": 16
+    },
+    {
+      "month": "2022-07",
+      "count": 11
+    },
+    {
+      "month": "2022-08",
+      "count": 11
+    },
+    {
+      "month": "2022-09",
+      "count": 18
+    },
+    {
+      "month": "2022-10",
+      "count": 15
+    },
+    {
+      "month": "2022-11",
+      "count": 20
+    },
+    {
+      "month": "2022-12",
+      "count": 18
+    },
+    {
+      "month": "2023-01",
+      "count": 13
+    },
+    {
+      "month": "2023-02",
+      "count": 14
+    },
+    {
+      "month": "2023-03",
+      "count": 19
+    },
+    {
+      "month": "2023-04",
+      "count": 18
+    },
+    {
+      "month": "2023-05",
+      "count": 15
+    },
+    {
+      "month": "2023-06",
+      "count": 7
+    },
+    {
+      "month": "2023-07",
+      "count": 12
+    },
+    {
+      "month": "2023-08",
+      "count": 12
+    },
+    {
+      "month": "2023-09",
+      "count": 16
+    },
+    {
+      "month": "2023-10",
+      "count": 12
+    },
+    {
+      "month": "2023-11",
+      "count": 18
+    },
+    {
+      "month": "2023-12",
+      "count": 9
+    },
+    {
+      "month": "2024-01",
+      "count": 5
+    },
+    {
+      "month": "2024-02",
+      "count": 15
+    },
+    {
+      "month": "2024-03",
+      "count": 11
+    },
+    {
+      "month": "2024-04",
+      "count": 9
+    },
+    {
+      "month": "2024-05",
+      "count": 20
+    },
+    {
+      "month": "2024-06",
+      "count": 20
+    },
+    {
+      "month": "2024-07",
+      "count": 12
+    },
+    {
+      "month": "2024-08",
+      "count": 11
+    },
+    {
+      "month": "2024-09",
+      "count": 3
+    },
+    {
+      "month": "2024-10",
+      "count": 7
+    },
+    {
+      "month": "2024-11",
+      "count": 10
+    },
+    {
+      "month": "2024-12",
+      "count": 8
+    },
+    {
+      "month": "2025-01",
+      "count": 7
+    },
+    {
+      "month": "2025-02",
+      "count": 17
+    },
+    {
+      "month": "2025-03",
+      "count": 8
+    },
+    {
+      "month": "2025-04",
+      "count": 8
+    },
+    {
+      "month": "2025-05",
+      "count": 11
+    },
+    {
+      "month": "2025-06",
+      "count": 9
+    },
+    {
+      "month": "2025-07",
+      "count": 5
+    },
+    {
+      "month": "2025-08",
+      "count": 7
+    },
+    {
+      "month": "2025-09",
+      "count": 12
+    },
+    {
+      "month": "2025-10",
+      "count": 7
+    },
+    {
+      "month": "2025-11",
+      "count": 2
+    },
+    {
+      "month": "2025-12",
+      "count": 11
+    },
+    {
+      "month": "2026-01",
+      "count": 26
+    },
+    {
+      "month": "2026-02",
+      "count": 6
+    },
+    {
+      "month": "2026-03",
+      "count": 10
+    },
+    {
+      "month": "2026-04",
+      "count": 11
+    },
+    {
+      "month": "2026-05",
+      "count": 9
+    },
+    {
+      "month": "2026-06",
+      "count": 2
+    },
+    {
+      "month": "2026-07",
+      "count": 7
+    },
+    {
+      "month": "2026-08",
+      "count": 10
+    },
+    {
+      "month": "2026-09",
+      "count": 10
+    },
+    {
+      "month": "2026-10",
+      "count": 5
+    },
+    {
+      "month": "2026-11",
+      "count": 16
+    },
+    {
+      "month": "2026-12",
+      "count": 9
+    }
+  ],
+  "month_seasonality": [
+    {
+      "month": 1,
+      "avg_per_year": 23.29,
+      "total": 326
+    },
+    {
+      "month": 2,
+      "avg_per_year": 21.93,
+      "total": 307
+    },
+    {
+      "month": 3,
+      "avg_per_year": 24.5,
+      "total": 343
+    },
+    {
+      "month": 4,
+      "avg_per_year": 23.36,
+      "total": 327
+    },
+    {
+      "month": 5,
+      "avg_per_year": 27.57,
+      "total": 386
+    },
+    {
+      "month": 6,
+      "avg_per_year": 22.14,
+      "total": 310
+    },
+    {
+      "month": 7,
+      "avg_per_year": 20.14,
+      "total": 282
+    },
+    {
+      "month": 8,
+      "avg_per_year": 23.29,
+      "total": 326
+    },
+    {
+      "month": 9,
+      "avg_per_year": 23.21,
+      "total": 325
+    },
+    {
+      "month": 10,
+      "avg_per_year": 22.64,
+      "total": 317
+    },
+    {
+      "month": 11,
+      "avg_per_year": 22.93,
+      "total": 321
+    },
+    {
+      "month": 12,
+      "avg_per_year": 23.21,
+      "total": 325
+    }
+  ],
+  "weekday_hour": {
+    "timezone": "UTC+8",
+    "weekday_counts": [
+      525,
+      721,
+      713,
+      700,
+      739,
+      472,
+      338
+    ],
+    "hour_counts": [
+      244,
+      198,
+      212,
+      196,
+      189,
+      183,
+      168,
+      134,
+      123,
+      129,
+      124,
+      110,
+      115,
+      112,
+      144,
+      107,
+      191,
+      241,
+      207,
+      190,
+      207,
+      206,
+      247,
+      231
+    ],
+    "heatmap": [
+      [
+        14,
+        15,
+        24,
+        20,
+        16,
+        15,
+        15,
+        12,
+        11,
+        15,
+        22,
+        14,
+        20,
+        15,
+        21,
+        17,
+        30,
+        47,
+        32,
+        31,
+        23,
+        31,
+        39,
+        26
+      ],
+      [
+        35,
+        30,
+        42,
+        33,
+        41,
+        33,
+        19,
+        27,
+        14,
+        21,
+        27,
+        21,
+        19,
+        16,
+        20,
+        14,
+        29,
+        52,
+        41,
+        39,
+        28,
+        41,
+        47,
+        32
+      ],
+      [
+        41,
+        37,
+        36,
+        47,
+        30,
+        31,
+        31,
+        21,
+        21,
+        13,
+        15,
+        14,
+        20,
+        17,
+        29,
+        10,
+        37,
+        36,
+        27,
+        27,
+        46,
+        35,
+        46,
+        46
+      ],
+      [
+        47,
+        32,
+        26,
+        25,
+        31,
+        32,
+        32,
+        20,
+        19,
+        24,
+        22,
+        18,
+        17,
+        16,
+        19,
+        20,
+        27,
+        43,
+        35,
+        31,
+        40,
+        34,
+        36,
+        54
+      ],
+      [
+        43,
+        40,
+        43,
+        26,
+        34,
+        27,
+        26,
+        30,
+        26,
+        24,
+        20,
+        23,
+        17,
+        22,
+        21,
+        21,
+        30,
+        34,
+        40,
+        38,
+        40,
+        39,
+        38,
+        37
+      ],
+      [
+        43,
+        28,
+        28,
+        27,
+        27,
+        24,
+        34,
+        11,
+        15,
+        21,
+        12,
+        6,
+        17,
+        16,
+        18,
+        16,
+        17,
+        11,
+        21,
+        9,
+        10,
+        19,
+        24,
+        18
+      ],
+      [
+        21,
+        16,
+        13,
+        18,
+        10,
+        21,
+        11,
+        13,
+        17,
+        11,
+        6,
+        14,
+        5,
+        10,
+        16,
+        9,
+        21,
+        18,
+        11,
+        15,
+        20,
+        7,
+        17,
+        18
+      ]
+    ],
+    "peak_weekday": 4,
+    "peak_hour": 22
+  },
+  "resolution": {
+    "closed_with_time": 4029,
+    "stats": {
+      "count": 4029,
+      "mean": 102.32,
+      "median": 0.55,
+      "p25": 0.05,
+      "p75": 18.21,
+      "p90": 174.79,
+      "p95": 587.56,
+      "max": 4011.73,
+      "min": 0.0
+    },
+    "buckets": [
+      {
+        "bucket": "≤1天",
+        "count": 2266,
+        "share": 56.24
+      },
+      {
+        "bucket": "1~7天",
+        "count": 504,
+        "share": 12.51
+      },
+      {
+        "bucket": "7~30天",
+        "count": 397,
+        "share": 9.85
+      },
+      {
+        "bucket": "30~90天",
+        "count": 288,
+        "share": 7.15
+      },
+      {
+        "bucket": "90~365天",
+        "count": 303,
+        "share": 7.52
+      },
+      {
+        "bucket": "1~3年",
+        "count": 165,
+        "share": 4.1
+      },
+      {
+        "bucket": ">3年",
+        "count": 106,
+        "share": 2.63
+      }
+    ],
+    "within_1d_rate": 56.24,
+    "within_7d_rate": 68.75,
+    "within_30d_rate": 78.61,
+    "within_90d_rate": 85.75,
+    "within_365d_rate": 93.27,
+    "within_30d_count": 3167
+  },
+  "open_age": {
+    "open_count": 179,
+    "stats": {
+      "count": 179,
+      "mean": 1914.91,
+      "median": 2057.86,
+      "p25": 412.83,
+      "p75": 2851.1,
+      "p90": 3677.89,
+      "p95": 4484.01,
+      "max": 4792.76,
+      "min": 9.24
+    },
+    "buckets": [
+      {
+        "bucket": "<30天",
+        "count": 9,
+        "share": 5.03
+      },
+      {
+        "bucket": "30~365天",
+        "count": 35,
+        "share": 19.55
+      },
+      {
+        "bucket": "1~3年",
+        "count": 14,
+        "share": 7.82
+      },
+      {
+        "bucket": "3~5年",
+        "count": 23,
+        "share": 12.85
+      },
+      {
+        "bucket": ">5年",
+        "count": 98,
+        "share": 54.75
+      }
+    ],
+    "oldest": [
+      {
+        "number": 1737,
+        "title": "[Suggestion] Simplify charset handling",
+        "created": "2013-11-14",
+        "age_days": 4792.8,
+        "comments": 6
+      },
+      {
+        "number": 1953,
+        "title": "The iterable produced by `Session.resolve_redirects` does not include the very f",
+        "created": "2014-03-13",
+        "age_days": 4673.5,
+        "comments": 14
+      },
+      {
+        "number": 2002,
+        "title": "bool(failure response) is False",
+        "created": "2014-04-14",
+        "age_days": 4641.3,
+        "comments": 20
+      },
+      {
+        "number": 2018,
+        "title": "Re-order proxy precedence.",
+        "created": "2014-04-25",
+        "age_days": 4631.1,
+        "comments": 18
+      },
+      {
+        "number": 2061,
+        "title": "Making https proxies easier to deal with",
+        "created": "2014-05-23",
+        "age_days": 4602.5,
+        "comments": 19
+      }
+    ]
+  },
+  "close_timeline": [
+    {
+      "year": 2011,
+      "closed": 165,
+      "median_resolution_days": 4.09,
+      "gt365_count": 0,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2012,
+      "closed": 371,
+      "median_resolution_days": 11.16,
+      "gt365_count": 2,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2013,
+      "closed": 388,
+      "median_resolution_days": 1.22,
+      "gt365_count": 1,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2014,
+      "closed": 291,
+      "median_resolution_days": 0.36,
+      "gt365_count": 4,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2015,
+      "closed": 375,
+      "median_resolution_days": 0.24,
+      "gt365_count": 22,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2016,
+      "closed": 379,
+      "median_resolution_days": 0.14,
+      "gt365_count": 13,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2017,
+      "closed": 410,
+      "median_resolution_days": 0.21,
+      "gt365_count": 19,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2018,
+      "closed": 300,
+      "median_resolution_days": 0.44,
+      "gt365_count": 6,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2019,
+      "closed": 109,
+      "median_resolution_days": 2.08,
+      "gt365_count": 4,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2020,
+      "closed": 280,
+      "median_resolution_days": 1.82,
+      "gt365_count": 6,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2021,
+      "closed": 262,
+      "median_resolution_days": 3.12,
+      "gt365_count": 88,
+      "not_planned_count": 0,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2022,
+      "closed": 157,
+      "median_resolution_days": 0.12,
+      "gt365_count": 4,
+      "not_planned_count": 17,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2023,
+      "closed": 164,
+      "median_resolution_days": 0.23,
+      "gt365_count": 7,
+      "not_planned_count": 61,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2024,
+      "closed": 148,
+      "median_resolution_days": 0.35,
+      "gt365_count": 38,
+      "not_planned_count": 43,
+      "duplicate_count": 0
+    },
+    {
+      "year": 2025,
+      "closed": 86,
+      "median_resolution_days": 0.04,
+      "gt365_count": 3,
+      "not_planned_count": 28,
+      "duplicate_count": 12
+    },
+    {
+      "year": 2026,
+      "closed": 144,
+      "median_resolution_days": 9.13,
+      "gt365_count": 54,
+      "not_planned_count": 22,
+      "duplicate_count": 22
+    }
+  ],
+  "label_activity": [
+    {
+      "year": 2011,
+      "created": 192,
+      "labeled_rate": 15.62,
+      "bug_label_count": 8
+    },
+    {
+      "year": 2012,
+      "created": 379,
+      "labeled_rate": 15.83,
+      "bug_label_count": 30
+    },
+    {
+      "year": 2013,
+      "created": 393,
+      "labeled_rate": 15.52,
+      "bug_label_count": 25
+    },
+    {
+      "year": 2014,
+      "created": 333,
+      "labeled_rate": 21.92,
+      "bug_label_count": 14
+    },
+    {
+      "year": 2015,
+      "created": 365,
+      "labeled_rate": 12.88,
+      "bug_label_count": 14
+    },
+    {
+      "year": 2016,
+      "created": 386,
+      "labeled_rate": 12.18,
+      "bug_label_count": 17
+    },
+    {
+      "year": 2017,
+      "created": 432,
+      "labeled_rate": 8.33,
+      "bug_label_count": 6
+    },
+    {
+      "year": 2018,
+      "created": 318,
+      "labeled_rate": 9.75,
+      "bug_label_count": 6
+    },
+    {
+      "year": 2019,
+      "created": 238,
+      "labeled_rate": 6.3,
+      "bug_label_count": 2
+    },
+    {
+      "year": 2020,
+      "created": 266,
+      "labeled_rate": 1.88,
+      "bug_label_count": 0
+    },
+    {
+      "year": 2021,
+      "created": 196,
+      "labeled_rate": 5.61,
+      "bug_label_count": 4
+    },
+    {
+      "year": 2022,
+      "created": 189,
+      "labeled_rate": 2.65,
+      "bug_label_count": 3
+    },
+    {
+      "year": 2023,
+      "created": 165,
+      "labeled_rate": 8.48,
+      "bug_label_count": 1
+    },
+    {
+      "year": 2024,
+      "created": 131,
+      "labeled_rate": 33.59,
+      "bug_label_count": 0
+    },
+    {
+      "year": 2025,
+      "created": 104,
+      "labeled_rate": 31.73,
+      "bug_label_count": 0
+    },
+    {
+      "year": 2026,
+      "created": 121,
+      "labeled_rate": 6.61,
+      "bug_label_count": 0
+    }
+  ],
+  "fast_close": {
+    "count": 2266,
+    "share_of_closed": 56.24,
+    "state_reason": {
+      "completed": 2092,
+      "not_planned": 145,
+      "duplicate": 29
+    },
+    "completed_share": 92.32
+  },
+  "labels": {
+    "distinct_labels": 23,
+    "labeled_share": 12.36,
+    "top_labels": [
+      {
+        "label": "Bug",
+        "count": 130,
+        "share": 3.09,
+        "open_rate": 6.15,
+        "median_resolution_days": 54.47
+      },
+      {
+        "label": "Contributor Friendly",
+        "count": 118,
+        "share": 2.8,
+        "open_rate": 1.69,
+        "median_resolution_days": 53.79
+      },
+      {
+        "label": "Feature Request",
+        "count": 99,
+        "share": 2.35,
+        "open_rate": 6.06,
+        "median_resolution_days": 19.32
+      },
+      {
+        "label": "Planned",
+        "count": 78,
+        "share": 1.85,
+        "open_rate": 10.26,
+        "median_resolution_days": 146.79
+      },
+      {
+        "label": "Propose Close",
+        "count": 72,
+        "share": 1.71,
+        "open_rate": 1.39,
+        "median_resolution_days": 97.91
+      },
+      {
+        "label": "Question/Not a bug",
+        "count": 71,
+        "share": 1.69,
+        "open_rate": 0.0,
+        "median_resolution_days": 0.0
+      },
+      {
+        "label": "actions/autoclose-qa",
+        "count": 48,
+        "share": 1.14,
+        "open_rate": 0.0,
+        "median_resolution_days": 0.0
+      },
+      {
+        "label": "Needs More Information",
+        "count": 40,
+        "share": 0.95,
+        "open_rate": 0.0,
+        "median_resolution_days": 23.33
+      },
+      {
+        "label": "Documentation",
+        "count": 30,
+        "share": 0.71,
+        "open_rate": 6.67,
+        "median_resolution_days": 175.72
+      },
+      {
+        "label": "Breaking API Change",
+        "count": 26,
+        "share": 0.62,
+        "open_rate": 46.15,
+        "median_resolution_days": 446.54
+      },
+      {
+        "label": "actions/autoclose-feat",
+        "count": 26,
+        "share": 0.62,
+        "open_rate": 0.0,
+        "median_resolution_days": 0.0
+      },
+      {
+        "label": "Needs Info",
+        "count": 20,
+        "share": 0.48,
+        "open_rate": 5.0,
+        "median_resolution_days": 18.18
+      },
+      {
+        "label": "GAE Support",
+        "count": 18,
+        "share": 0.43,
+        "open_rate": 0.0,
+        "median_resolution_days": 0.53
+      },
+      {
+        "label": "Needs BDFL Input",
+        "count": 18,
+        "share": 0.43,
+        "open_rate": 11.11,
+        "median_resolution_days": 248.18
+      },
+      {
+        "label": "Fixed",
+        "count": 12,
+        "share": 0.29,
+        "open_rate": 0.0,
+        "median_resolution_days": 33.25
+      },
+      {
+        "label": "3.0",
+        "count": 8,
+        "share": 0.19,
+        "open_rate": 12.5,
+        "median_resolution_days": 133.77
+      },
+      {
+        "label": "Please Review",
+        "count": 4,
+        "share": 0.1,
+        "open_rate": 0.0,
+        "median_resolution_days": 6.98
+      },
+      {
+        "label": "PR(s) Wanted",
+        "count": 4,
+        "share": 0.1,
+        "open_rate": 0.0,
+        "median_resolution_days": 67.04
+      },
+      {
+        "label": "spam",
+        "count": 4,
+        "share": 0.1,
+        "open_rate": 0.0,
+        "median_resolution_days": 0.03
+      },
+      {
+        "label": "Minion Seal of Approval",
+        "count": 1,
+        "share": 0.02,
+        "open_rate": 0.0,
+        "median_resolution_days": 130.29
+      }
+    ],
+    "cooccurrence_top10": [
+      {
+        "pair": "Question/Not a bug + actions/autoclose-qa",
+        "count": 45
+      },
+      {
+        "pair": "Bug + Contributor Friendly",
+        "count": 39
+      },
+      {
+        "pair": "Contributor Friendly + Planned",
+        "count": 34
+      },
+      {
+        "pair": "Feature Request + actions/autoclose-feat",
+        "count": 26
+      },
+      {
+        "pair": "Contributor Friendly + Documentation",
+        "count": 18
+      },
+      {
+        "pair": "Feature Request + Planned",
+        "count": 17
+      },
+      {
+        "pair": "Needs More Information + Propose Close",
+        "count": 17
+      },
+      {
+        "pair": "Contributor Friendly + Feature Request",
+        "count": 16
+      },
+      {
+        "pair": "Bug + Planned",
+        "count": 15
+      },
+      {
+        "pair": "Documentation + Planned",
+        "count": 9
+      }
+    ]
+  },
+  "bug_vs_nonbug": {
+    "with_bug_label": {
+      "count": 130,
+      "open_rate": 6.15,
+      "median_resolution_days": 54.47,
+      "median_comments": 7.0,
+      "median_body_length": 945.5,
+      "template4_plus_rate": 8.46
+    },
+    "without_bug_label": {
+      "count": 4078,
+      "open_rate": 4.19,
+      "median_resolution_days": 0.49,
+      "median_comments": 3.0,
+      "median_body_length": 851.0,
+      "template4_plus_rate": 17.31
+    }
+  },
+  "text": {
+    "title_length_stats": {
+      "count": 4208,
+      "mean": 50.35,
+      "median": 47.0,
+      "p25": 33.0,
+      "p75": 63.0,
+      "p90": 80.0,
+      "p95": 94.0,
+      "max": 296.0,
+      "min": 1.0
+    },
+    "body_length_stats": {
+      "count": 4208,
+      "mean": 1457.94,
+      "median": 856.0,
+      "p25": 371.0,
+      "p75": 1833.0,
+      "p90": 3087.1,
+      "p95": 4520.6,
+      "max": 65550.0,
+      "min": 0.0
+    },
+    "template_fields": [
+      {
+        "field": "Summary",
+        "count": 64,
+        "share": 1.52
+      },
+      {
+        "field": "Expected Result",
+        "count": 914,
+        "share": 21.72
+      },
+      {
+        "field": "Actual Result",
+        "count": 889,
+        "share": 21.13
+      },
+      {
+        "field": "Reproduction Steps",
+        "count": 949,
+        "share": 22.55
+      },
+      {
+        "field": "System Information",
+        "count": 984,
+        "share": 23.38
+      }
+    ],
+    "template_field_count_dist": {
+      "0": 2970,
+      "1": 271,
+      "2": 121,
+      "3": 129,
+      "4": 685,
+      "5": 32
+    },
+    "template_4plus_count": 717,
+    "template_4plus_rate": 17.04,
+    "topics": [
+      {
+        "topic": "SSL/TLS 证书",
+        "count": 810,
+        "share": 19.25
+      },
+      {
+        "topic": "代理 Proxy",
+        "count": 473,
+        "share": 11.24
+      },
+      {
+        "topic": "超时与连接",
+        "count": 1712,
+        "share": 40.68
+      },
+      {
+        "topic": "重定向",
+        "count": 433,
+        "share": 10.29
+      },
+      {
+        "topic": "Cookie 与会话",
+        "count": 1280,
+        "share": 30.42
+      },
+      {
+        "topic": "认证 Auth",
+        "count": 451,
+        "share": 10.72
+      },
+      {
+        "topic": "请求头 Header",
+        "count": 1121,
+        "share": 26.64
+      },
+      {
+        "topic": "编码与解码",
+        "count": 1412,
+        "share": 33.56
+      },
+      {
+        "topic": "文件上传 Multipart",
+        "count": 281,
+        "share": 6.68
+      },
+      {
+        "topic": "流式传输",
+        "count": 638,
+        "share": 15.16
+      },
+      {
+        "topic": "URL 与参数",
+        "count": 1666,
+        "share": 39.59
+      },
+      {
+        "topic": "响应对象",
+        "count": 1474,
+        "share": 35.03
+      },
+      {
+        "topic": "安装与导入",
+        "count": 312,
+        "share": 7.41
+      },
+      {
+        "topic": "平台与环境",
+        "count": 1251,
+        "share": 29.73
+      },
+      {
+        "topic": "兼容性与回归",
+        "count": 236,
+        "share": 5.61
+      },
+      {
+        "topic": "HTTP 方法",
+        "count": 481,
+        "share": 11.43
+      }
+    ],
+    "version_mentioned_count": 1252,
+    "version_mentioned_rate": 29.75,
+    "top_versions": [
+      {
+        "version": "2.16",
+        "count": 314,
+        "share": 25.08
+      },
+      {
+        "version": "2.18",
+        "count": 195,
+        "share": 15.58
+      },
+      {
+        "version": "2.22",
+        "count": 78,
+        "share": 6.23
+      },
+      {
+        "version": "2.28",
+        "count": 76,
+        "share": 6.07
+      },
+      {
+        "version": "2.32",
+        "count": 70,
+        "share": 5.59
+      },
+      {
+        "version": "2.25",
+        "count": 67,
+        "share": 5.35
+      },
+      {
+        "version": "2.31",
+        "count": 54,
+        "share": 4.31
+      },
+      {
+        "version": "2.21",
+        "count": 49,
+        "share": 3.91
+      },
+      {
+        "version": "2.27",
+        "count": 49,
+        "share": 3.91
+      },
+      {
+        "version": "2.24",
+        "count": 41,
+        "share": 3.27
+      },
+      {
+        "version": "2.26",
+        "count": 39,
+        "share": 3.12
+      },
+      {
+        "version": "2.23",
+        "count": 36,
+        "share": 2.88
+      },
+      {
+        "version": "2.19",
+        "count": 35,
+        "share": 2.8
+      },
+      {
+        "version": "2.11",
+        "count": 33,
+        "share": 2.64
+      },
+      {
+        "version": "2.9",
+        "count": 29,
+        "share": 2.32
+      }
+    ]
+  },
+  "comments": {
+    "stats": {
+      "count": 4208,
+      "mean": 5.35,
+      "median": 3.0,
+      "p25": 1.0,
+      "p75": 6.0,
+      "p90": 12.0,
+      "p95": 18.0,
+      "max": 211.0,
+      "min": 0.0
+    },
+    "buckets": [
+      {
+        "bucket": "0 条",
+        "count": 209,
+        "share": 4.97
+      },
+      {
+        "bucket": "1~2 条",
+        "count": 1743,
+        "share": 41.42
+      },
+      {
+        "bucket": "3~5 条",
+        "count": 1092,
+        "share": 25.95
+      },
+      {
+        "bucket": "6~10 条",
+        "count": 645,
+        "share": 15.33
+      },
+      {
+        "bucket": ">10 条",
+        "count": 519,
+        "share": 12.33
+      }
+    ],
+    "zero_comment_rate": 4.97,
+    "median_resolution_zero_comment": 0.13,
+    "median_resolution_with_comment": 0.59
+  },
+  "reporters": {
+    "distinct_authors": 3304,
+    "one_time_authors": 2941,
+    "one_time_author_rate": 89.01,
+    "top10_authors": [
+      {
+        "author": "kennethreitz",
+        "count": 120,
+        "share": 2.85
+      },
+      {
+        "author": "ghost",
+        "count": 81,
+        "share": 1.92
+      },
+      {
+        "author": "Lukasa",
+        "count": 30,
+        "share": 0.71
+      },
+      {
+        "author": "piotr-dobrogost",
+        "count": 21,
+        "share": 0.5
+      },
+      {
+        "author": "sigmavirus24",
+        "count": 20,
+        "share": 0.48
+      },
+      {
+        "author": "LakshmiMandal",
+        "count": 18,
+        "share": 0.43
+      },
+      {
+        "author": "kevinburke",
+        "count": 15,
+        "share": 0.36
+      },
+      {
+        "author": "achapkowski",
+        "count": 14,
+        "share": 0.33
+      },
+      {
+        "author": "jvanasco",
+        "count": 12,
+        "share": 0.29
+      },
+      {
+        "author": "ssbarnea",
+        "count": 10,
+        "share": 0.24
+      }
+    ],
+    "top10_share": 8.1,
+    "author_association": {
+      "NONE": 3605,
+      "CONTRIBUTOR": 556,
+      "MEMBER": 47
+    }
+  }
+}

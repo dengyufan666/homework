@@ -1,0 +1,1637 @@
+{
+  "requests_version": "2.34.2",
+  "summary": {
+    "files": 19,
+    "lines": 6385,
+    "classes": 52,
+    "functions": 267,
+    "raise_sites": 65,
+    "domain_raise_sites": 39,
+    "catch_handlers": 81,
+    "warning_sites": 9,
+    "exception_classes": 25,
+    "public_exceptions": 22,
+    "public_api": 25,
+    "avg_complexity": 3.22,
+    "max_complexity": 21
+  },
+  "modules": [
+    {
+      "module": "__init__",
+      "file": "__init__.py",
+      "lines": 219,
+      "classes": 0,
+      "functions": 2,
+      "raise_sites": 0,
+      "catches": 7,
+      "warnings": 3,
+      "max_complexity": 5
+    },
+    {
+      "module": "__version__",
+      "file": "__version__.py",
+      "lines": 14,
+      "classes": 0,
+      "functions": 0,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 0
+    },
+    {
+      "module": "_internal_utils",
+      "file": "_internal_utils.py",
+      "lines": 51,
+      "classes": 0,
+      "functions": 2,
+      "raise_sites": 0,
+      "catches": 1,
+      "warnings": 0,
+      "max_complexity": 2
+    },
+    {
+      "module": "_types",
+      "file": "_types.py",
+      "lines": 183,
+      "classes": 8,
+      "functions": 3,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 3
+    },
+    {
+      "module": "adapters",
+      "file": "adapters.py",
+      "lines": 748,
+      "classes": 2,
+      "functions": 20,
+      "raise_sites": 23,
+      "catches": 11,
+      "warnings": 1,
+      "max_complexity": 19
+    },
+    {
+      "module": "api",
+      "file": "api.py",
+      "lines": 180,
+      "classes": 0,
+      "functions": 8,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 1
+    },
+    {
+      "module": "auth",
+      "file": "auth.py",
+      "lines": 354,
+      "classes": 4,
+      "functions": 24,
+      "raise_sites": 1,
+      "catches": 0,
+      "warnings": 2,
+      "max_complexity": 19
+    },
+    {
+      "module": "certs",
+      "file": "certs.py",
+      "lines": 18,
+      "classes": 0,
+      "functions": 0,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 0
+    },
+    {
+      "module": "compat",
+      "file": "compat.py",
+      "lines": 113,
+      "classes": 0,
+      "functions": 1,
+      "raise_sites": 0,
+      "catches": 4,
+      "warnings": 0,
+      "max_complexity": 4
+    },
+    {
+      "module": "cookies",
+      "file": "cookies.py",
+      "lines": 625,
+      "classes": 4,
+      "functions": 52,
+      "raise_sites": 7,
+      "catches": 3,
+      "warnings": 0,
+      "max_complexity": 9
+    },
+    {
+      "module": "exceptions",
+      "file": "exceptions.py",
+      "lines": 162,
+      "classes": 25,
+      "functions": 3,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 4
+    },
+    {
+      "module": "help",
+      "file": "help.py",
+      "lines": 134,
+      "classes": 0,
+      "functions": 3,
+      "raise_sites": 0,
+      "catches": 4,
+      "warnings": 0,
+      "max_complexity": 6
+    },
+    {
+      "module": "hooks",
+      "file": "hooks.py",
+      "lines": 48,
+      "classes": 0,
+      "functions": 2,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 6
+    },
+    {
+      "module": "models",
+      "file": "models.py",
+      "lines": 1180,
+      "classes": 5,
+      "functions": 52,
+      "raise_sites": 21,
+      "catches": 20,
+      "warnings": 0,
+      "max_complexity": 21
+    },
+    {
+      "module": "packages",
+      "file": "packages.py",
+      "lines": 23,
+      "classes": 0,
+      "functions": 0,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 0
+    },
+    {
+      "module": "sessions",
+      "file": "sessions.py",
+      "lines": 920,
+      "classes": 2,
+      "functions": 29,
+      "raise_sites": 3,
+      "catches": 5,
+      "warnings": 0,
+      "max_complexity": 15
+    },
+    {
+      "module": "status_codes",
+      "file": "status_codes.py",
+      "lines": 128,
+      "classes": 0,
+      "functions": 2,
+      "raise_sites": 0,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 6
+    },
+    {
+      "module": "structures",
+      "file": "structures.py",
+      "lines": 130,
+      "classes": 2,
+      "functions": 17,
+      "raise_sites": 1,
+      "catches": 0,
+      "warnings": 0,
+      "max_complexity": 2
+    },
+    {
+      "module": "utils",
+      "file": "utils.py",
+      "lines": 1155,
+      "classes": 0,
+      "functions": 47,
+      "raise_sites": 9,
+      "catches": 26,
+      "warnings": 3,
+      "max_complexity": 18
+    }
+  ],
+  "raise_sites": [
+    {
+      "file": "adapters.py",
+      "line": 67,
+      "function": "SOCKSProxyManager",
+      "exception": "InvalidSchema",
+      "message": "Missing dependencies for SOCKS support."
+    },
+    {
+      "file": "adapters.py",
+      "line": 151,
+      "function": "BaseAdapter.send",
+      "exception": "NotImplementedError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 155,
+      "function": "BaseAdapter.close",
+      "exception": "NotImplementedError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 332,
+      "function": "HTTPAdapter.cert_verify",
+      "exception": "OSError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 356,
+      "function": "HTTPAdapter.cert_verify",
+      "exception": "OSError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 361,
+      "function": "HTTPAdapter.cert_verify",
+      "exception": "OSError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 491,
+      "function": "HTTPAdapter.get_connection_with_tls_context",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 496,
+      "function": "HTTPAdapter.get_connection_with_tls_context",
+      "exception": "InvalidProxyURL",
+      "message": "Please check proxy URL. It is malformed and could be missing the host."
+    },
+    {
+      "file": "adapters.py",
+      "line": 541,
+      "function": "HTTPAdapter.get_connection",
+      "exception": "InvalidProxyURL",
+      "message": "Please check proxy URL. It is malformed and could be missing the host."
+    },
+    {
+      "file": "adapters.py",
+      "line": 666,
+      "function": "HTTPAdapter.send",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 686,
+      "function": "HTTPAdapter.send",
+      "exception": "ValueError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 711,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 717,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectTimeout",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 720,
+      "function": "HTTPAdapter.send",
+      "exception": "RetryError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 723,
+      "function": "HTTPAdapter.send",
+      "exception": "ProxyError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 727,
+      "function": "HTTPAdapter.send",
+      "exception": "SSLError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 729,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 732,
+      "function": "HTTPAdapter.send",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 735,
+      "function": "HTTPAdapter.send",
+      "exception": "ProxyError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 740,
+      "function": "HTTPAdapter.send",
+      "exception": "SSLError",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 742,
+      "function": "HTTPAdapter.send",
+      "exception": "ReadTimeout",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 744,
+      "function": "HTTPAdapter.send",
+      "exception": "InvalidHeader",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 746,
+      "function": "HTTPAdapter.send",
+      "exception": "re-raise",
+      "message": ""
+    },
+    {
+      "file": "auth.py",
+      "line": 82,
+      "function": "AuthBase.__call__",
+      "exception": "NotImplementedError",
+      "message": "Auth hooks must be callable."
+    },
+    {
+      "file": "cookies.py",
+      "line": 91,
+      "function": "MockRequest.add_header",
+      "exception": "NotImplementedError",
+      "message": "Cookie headers should be added with add_unredirected_header()"
+    },
+    {
+      "file": "cookies.py",
+      "line": 421,
+      "function": "RequestsCookieJar._find",
+      "exception": "KeyError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 444,
+      "function": "RequestsCookieJar._find_no_duplicates",
+      "exception": "CookieConflictError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 452,
+      "function": "RequestsCookieJar._find_no_duplicates",
+      "exception": "KeyError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 518,
+      "function": "create_cookie",
+      "exception": "TypeError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 539,
+      "function": "morsel_to_cookie",
+      "exception": "TypeError",
+      "message": ""
+    },
+    {
+      "file": "cookies.py",
+      "line": 614,
+      "function": "merge_cookies",
+      "exception": "ValueError",
+      "message": "You can only merge into CookieJar"
+    },
+    {
+      "file": "models.py",
+      "line": 196,
+      "function": "RequestEncodingMixin._encode_files",
+      "exception": "ValueError",
+      "message": "Files must be provided."
+    },
+    {
+      "file": "models.py",
+      "line": 198,
+      "function": "RequestEncodingMixin._encode_files",
+      "exception": "ValueError",
+      "message": "Data must not be a string."
+    },
+    {
+      "file": "models.py",
+      "line": 264,
+      "function": "RequestHooksMixin.register_hook",
+      "exception": "ValueError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 478,
+      "function": "PreparedRequest._get_idna_encoded_host",
+      "exception": "UnicodeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 511,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 514,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "MissingSchema",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 520,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 530,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": "URL has an invalid label."
+    },
+    {
+      "file": "models.py",
+      "line": 532,
+      "function": "PreparedRequest.prepare_url",
+      "exception": "InvalidURL",
+      "message": "URL has an invalid label."
+    },
+    {
+      "file": "models.py",
+      "line": 594,
+      "function": "PreparedRequest.prepare_body",
+      "exception": "InvalidJSONError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 621,
+      "function": "PreparedRequest.prepare_body",
+      "exception": "NotImplementedError",
+      "message": "Streamed bodies and files are mutually exclusive."
+    },
+    {
+      "file": "models.py",
+      "line": 939,
+      "function": "Response.iter_content.generate",
+      "exception": "ChunkedEncodingError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 941,
+      "function": "Response.iter_content.generate",
+      "exception": "ContentDecodingError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 943,
+      "function": "Response.iter_content.generate",
+      "exception": "ConnectionError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 945,
+      "function": "Response.iter_content.generate",
+      "exception": "RequestsSSLError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 957,
+      "function": "Response.iter_content",
+      "exception": "StreamConsumedError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 959,
+      "function": "Response.iter_content",
+      "exception": "TypeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 1037,
+      "function": "Response.content",
+      "exception": "RuntimeError",
+      "message": "The content for this response was already consumed"
+    },
+    {
+      "file": "models.py",
+      "line": 1113,
+      "function": "Response.json",
+      "exception": "RequestsJSONDecodeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 1120,
+      "function": "Response.json",
+      "exception": "RequestsJSONDecodeError",
+      "message": ""
+    },
+    {
+      "file": "models.py",
+      "line": 1167,
+      "function": "Response.raise_for_status",
+      "exception": "HTTPError",
+      "message": ""
+    },
+    {
+      "file": "sessions.py",
+      "line": 217,
+      "function": "SessionRedirectMixin.resolve_redirects",
+      "exception": "TooManyRedirects",
+      "message": ""
+    },
+    {
+      "file": "sessions.py",
+      "line": 768,
+      "function": "Session.send",
+      "exception": "ValueError",
+      "message": "You can only send PreparedRequests."
+    },
+    {
+      "file": "sessions.py",
+      "line": 881,
+      "function": "Session.get_adapter",
+      "exception": "InvalidSchema",
+      "message": ""
+    },
+    {
+      "file": "structures.py",
+      "line": 114,
+      "function": "LookupDict.__getattr__",
+      "exception": "AttributeError",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 276,
+      "function": "get_netrc_auth",
+      "exception": "re-raise",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 338,
+      "function": "atomic_open",
+      "exception": "re-raise",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 365,
+      "function": "from_key_val_list",
+      "exception": "ValueError",
+      "message": "cannot encode objects that are not 2-tuples"
+    },
+    {
+      "file": "utils.py",
+      "line": 399,
+      "function": "to_key_val_list",
+      "exception": "ValueError",
+      "message": "cannot encode objects that are not 2-tuples"
+    },
+    {
+      "file": "utils.py",
+      "line": 693,
+      "function": "unquote_unreserved",
+      "exception": "InvalidURL",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 1109,
+      "function": "_validate_header_part",
+      "exception": "InvalidHeader",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 1116,
+      "function": "_validate_header_part",
+      "exception": "InvalidHeader",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 1151,
+      "function": "rewind_body",
+      "exception": "UnrewindableBodyError",
+      "message": "An error occurred when rewinding request body for redirect."
+    },
+    {
+      "file": "utils.py",
+      "line": 1155,
+      "function": "rewind_body",
+      "exception": "UnrewindableBodyError",
+      "message": "Unable to rewind request body for redirect."
+    }
+  ],
+  "raise_by_exception": [
+    {
+      "exception": "ValueError",
+      "count": 8,
+      "topic": "其他/标准异常"
+    },
+    {
+      "exception": "InvalidURL",
+      "count": 7,
+      "topic": "URL 与参数"
+    },
+    {
+      "exception": "NotImplementedError",
+      "count": 5,
+      "topic": "其他/标准异常"
+    },
+    {
+      "exception": "ConnectionError",
+      "count": 4,
+      "topic": "超时与连接"
+    },
+    {
+      "exception": "OSError",
+      "count": 3,
+      "topic": "其他/标准异常"
+    },
+    {
+      "exception": "InvalidHeader",
+      "count": 3,
+      "topic": "请求头 Header"
+    },
+    {
+      "exception": "re-raise",
+      "count": 3,
+      "topic": "其他/标准异常"
+    },
+    {
+      "exception": "TypeError",
+      "count": 3,
+      "topic": "其他/标准异常"
+    },
+    {
+      "exception": "InvalidSchema",
+      "count": 2,
+      "topic": "URL 与参数"
+    },
+    {
+      "exception": "InvalidProxyURL",
+      "count": 2,
+      "topic": "代理 Proxy"
+    },
+    {
+      "exception": "ProxyError",
+      "count": 2,
+      "topic": "代理 Proxy"
+    },
+    {
+      "exception": "SSLError",
+      "count": 2,
+      "topic": "SSL/TLS 证书"
+    },
+    {
+      "exception": "KeyError",
+      "count": 2,
+      "topic": "其他/标准异常"
+    },
+    {
+      "exception": "RequestsJSONDecodeError",
+      "count": 2,
+      "topic": "编码与解码"
+    },
+    {
+      "exception": "UnrewindableBodyError",
+      "count": 2,
+      "topic": "流式传输"
+    },
+    {
+      "exception": "ConnectTimeout",
+      "count": 1,
+      "topic": "超时与连接"
+    },
+    {
+      "exception": "RetryError",
+      "count": 1,
+      "topic": "超时与连接"
+    },
+    {
+      "exception": "ReadTimeout",
+      "count": 1,
+      "topic": "超时与连接"
+    },
+    {
+      "exception": "CookieConflictError",
+      "count": 1,
+      "topic": "Cookie 与会话"
+    },
+    {
+      "exception": "UnicodeError",
+      "count": 1,
+      "topic": "编码与解码"
+    },
+    {
+      "exception": "MissingSchema",
+      "count": 1,
+      "topic": "URL 与参数"
+    },
+    {
+      "exception": "InvalidJSONError",
+      "count": 1,
+      "topic": "编码与解码"
+    },
+    {
+      "exception": "ChunkedEncodingError",
+      "count": 1,
+      "topic": "流式传输"
+    },
+    {
+      "exception": "ContentDecodingError",
+      "count": 1,
+      "topic": "编码与解码"
+    },
+    {
+      "exception": "RequestsSSLError",
+      "count": 1,
+      "topic": "SSL/TLS 证书"
+    },
+    {
+      "exception": "StreamConsumedError",
+      "count": 1,
+      "topic": "流式传输"
+    },
+    {
+      "exception": "RuntimeError",
+      "count": 1,
+      "topic": "其他/标准异常"
+    },
+    {
+      "exception": "HTTPError",
+      "count": 1,
+      "topic": "响应对象"
+    },
+    {
+      "exception": "TooManyRedirects",
+      "count": 1,
+      "topic": "重定向"
+    },
+    {
+      "exception": "AttributeError",
+      "count": 1,
+      "topic": "其他/标准异常"
+    }
+  ],
+  "raise_by_module": [
+    {
+      "module": "adapters",
+      "raise_sites": 23
+    },
+    {
+      "module": "models",
+      "raise_sites": 21
+    },
+    {
+      "module": "utils",
+      "raise_sites": 9
+    },
+    {
+      "module": "cookies",
+      "raise_sites": 7
+    },
+    {
+      "module": "sessions",
+      "raise_sites": 3
+    },
+    {
+      "module": "auth",
+      "raise_sites": 1
+    },
+    {
+      "module": "structures",
+      "raise_sites": 1
+    }
+  ],
+  "warning_sites": [
+    {
+      "file": "__init__.py",
+      "line": 92,
+      "function": "check_compatibility",
+      "category": "RequestsDependencyWarning",
+      "message": "Unable to find acceptable character detection dependency (chardet or charset_normalizer)."
+    },
+    {
+      "file": "__init__.py",
+      "line": 108,
+      "function": "_check_cryptography",
+      "category": "RequestsDependencyWarning",
+      "message": ""
+    },
+    {
+      "file": "__init__.py",
+      "line": 119,
+      "function": "<module>",
+      "category": "RequestsDependencyWarning",
+      "message": ""
+    },
+    {
+      "file": "adapters.py",
+      "line": 526,
+      "function": "HTTPAdapter.get_connection",
+      "category": "DeprecationWarning",
+      "message": "`get_connection` has been deprecated in favor of `get_connection_with_tls_context`. Custom HTTPAdapter subclasses will n"
+    },
+    {
+      "file": "auth.py",
+      "line": 45,
+      "function": "_basic_auth_str",
+      "category": "DeprecationWarning",
+      "message": ""
+    },
+    {
+      "file": "auth.py",
+      "line": 55,
+      "function": "_basic_auth_str",
+      "category": "DeprecationWarning",
+      "message": ""
+    },
+    {
+      "file": "utils.py",
+      "line": 189,
+      "function": "super_len",
+      "category": "FileModeWarning",
+      "message": "Requests has determined the content-length for this request using the binary size of the file: however, the file has bee"
+    },
+    {
+      "file": "utils.py",
+      "line": 527,
+      "function": "get_encodings_from_content",
+      "category": "DeprecationWarning",
+      "message": "In requests 3.0, get_encodings_from_content will be removed. For more information, please see the discussion on issue #2"
+    },
+    {
+      "file": "utils.py",
+      "line": 645,
+      "function": "get_unicode_from_response",
+      "category": "DeprecationWarning",
+      "message": "In requests 3.0, get_unicode_from_response will be removed. For more information, please see the discussion on issue #22"
+    }
+  ],
+  "exception_classes": [
+    {
+      "name": "RequestException",
+      "file": "exceptions.py",
+      "line": 20,
+      "bases": [
+        "IOError"
+      ],
+      "ancestors": [
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "InvalidJSONError",
+      "file": "exceptions.py",
+      "line": 38,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "JSONDecodeError",
+      "file": "exceptions.py",
+      "line": 42,
+      "bases": [
+        "InvalidJSONError",
+        "CompatJSONDecodeError"
+      ],
+      "ancestors": [
+        "InvalidJSONError",
+        "RequestException",
+        "IOError",
+        "CompatJSONDecodeError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "HTTPError",
+      "file": "exceptions.py",
+      "line": 66,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "ConnectionError",
+      "file": "exceptions.py",
+      "line": 70,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "ProxyError",
+      "file": "exceptions.py",
+      "line": 74,
+      "bases": [
+        "ConnectionError"
+      ],
+      "ancestors": [
+        "ConnectionError",
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "SSLError",
+      "file": "exceptions.py",
+      "line": 78,
+      "bases": [
+        "ConnectionError"
+      ],
+      "ancestors": [
+        "ConnectionError",
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "Timeout",
+      "file": "exceptions.py",
+      "line": 82,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "ConnectTimeout",
+      "file": "exceptions.py",
+      "line": 91,
+      "bases": [
+        "ConnectionError",
+        "Timeout"
+      ],
+      "ancestors": [
+        "ConnectionError",
+        "RequestException",
+        "IOError",
+        "Timeout"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "ReadTimeout",
+      "file": "exceptions.py",
+      "line": 98,
+      "bases": [
+        "Timeout"
+      ],
+      "ancestors": [
+        "Timeout",
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "URLRequired",
+      "file": "exceptions.py",
+      "line": 102,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "TooManyRedirects",
+      "file": "exceptions.py",
+      "line": 106,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "MissingSchema",
+      "file": "exceptions.py",
+      "line": 110,
+      "bases": [
+        "RequestException",
+        "ValueError"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError",
+        "ValueError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "InvalidSchema",
+      "file": "exceptions.py",
+      "line": 114,
+      "bases": [
+        "RequestException",
+        "ValueError"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError",
+        "ValueError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "InvalidURL",
+      "file": "exceptions.py",
+      "line": 118,
+      "bases": [
+        "RequestException",
+        "ValueError"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError",
+        "ValueError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "InvalidHeader",
+      "file": "exceptions.py",
+      "line": 122,
+      "bases": [
+        "RequestException",
+        "ValueError"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError",
+        "ValueError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "InvalidProxyURL",
+      "file": "exceptions.py",
+      "line": 126,
+      "bases": [
+        "InvalidURL"
+      ],
+      "ancestors": [
+        "InvalidURL",
+        "RequestException",
+        "IOError",
+        "ValueError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "ChunkedEncodingError",
+      "file": "exceptions.py",
+      "line": 130,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "ContentDecodingError",
+      "file": "exceptions.py",
+      "line": 134,
+      "bases": [
+        "RequestException",
+        "BaseHTTPError"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError",
+        "BaseHTTPError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "StreamConsumedError",
+      "file": "exceptions.py",
+      "line": 138,
+      "bases": [
+        "RequestException",
+        "TypeError"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError",
+        "TypeError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "RetryError",
+      "file": "exceptions.py",
+      "line": 142,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "UnrewindableBodyError",
+      "file": "exceptions.py",
+      "line": 146,
+      "bases": [
+        "RequestException"
+      ],
+      "ancestors": [
+        "RequestException",
+        "IOError"
+      ],
+      "is_request_exception": true,
+      "is_warning": false
+    },
+    {
+      "name": "RequestsWarning",
+      "file": "exceptions.py",
+      "line": 153,
+      "bases": [
+        "Warning"
+      ],
+      "ancestors": [
+        "Warning"
+      ],
+      "is_request_exception": false,
+      "is_warning": true
+    },
+    {
+      "name": "FileModeWarning",
+      "file": "exceptions.py",
+      "line": 157,
+      "bases": [
+        "RequestsWarning",
+        "DeprecationWarning"
+      ],
+      "ancestors": [
+        "RequestsWarning",
+        "Warning",
+        "DeprecationWarning"
+      ],
+      "is_request_exception": false,
+      "is_warning": true
+    },
+    {
+      "name": "RequestsDependencyWarning",
+      "file": "exceptions.py",
+      "line": 161,
+      "bases": [
+        "RequestsWarning"
+      ],
+      "ancestors": [
+        "RequestsWarning",
+        "Warning"
+      ],
+      "is_request_exception": false,
+      "is_warning": true
+    }
+  ],
+  "public_exceptions": [
+    "RequestException",
+    "InvalidJSONError",
+    "JSONDecodeError",
+    "HTTPError",
+    "ConnectionError",
+    "ProxyError",
+    "SSLError",
+    "Timeout",
+    "ConnectTimeout",
+    "ReadTimeout",
+    "URLRequired",
+    "TooManyRedirects",
+    "MissingSchema",
+    "InvalidSchema",
+    "InvalidURL",
+    "InvalidHeader",
+    "InvalidProxyURL",
+    "ChunkedEncodingError",
+    "ContentDecodingError",
+    "StreamConsumedError",
+    "RetryError",
+    "UnrewindableBodyError"
+  ],
+  "public_api": [
+    "ConnectionError",
+    "ConnectTimeout",
+    "HTTPError",
+    "JSONDecodeError",
+    "PreparedRequest",
+    "ReadTimeout",
+    "Request",
+    "RequestException",
+    "Response",
+    "Session",
+    "Timeout",
+    "TooManyRedirects",
+    "URLRequired",
+    "codes",
+    "delete",
+    "get",
+    "head",
+    "options",
+    "packages",
+    "patch",
+    "post",
+    "put",
+    "request",
+    "session",
+    "utils"
+  ],
+  "top_complex_functions": [
+    {
+      "qualname": "RequestEncodingMixin._encode_files",
+      "file": "models.py",
+      "line": 184,
+      "complexity": 21
+    },
+    {
+      "qualname": "HTTPAdapter.send",
+      "file": "adapters.py",
+      "line": 634,
+      "complexity": 19
+    },
+    {
+      "qualname": "HTTPDigestAuth.build_digest_header",
+      "file": "auth.py",
+      "line": 157,
+      "complexity": 19
+    },
+    {
+      "qualname": "PreparedRequest.prepare_body",
+      "file": "models.py",
+      "line": 574,
+      "complexity": 19
+    },
+    {
+      "qualname": "PreparedRequest.prepare_url",
+      "file": "models.py",
+      "line": 481,
+      "complexity": 18
+    },
+    {
+      "qualname": "should_bypass_proxies",
+      "file": "utils.py",
+      "line": 810,
+      "complexity": 18
+    },
+    {
+      "qualname": "super_len",
+      "file": "utils.py",
+      "line": 160,
+      "complexity": 16
+    },
+    {
+      "qualname": "get_netrc_auth",
+      "file": "utils.py",
+      "line": 231,
+      "complexity": 16
+    },
+    {
+      "qualname": "SessionRedirectMixin.resolve_redirects",
+      "file": "sessions.py",
+      "line": 186,
+      "complexity": 15
+    },
+    {
+      "qualname": "HTTPAdapter.cert_verify",
+      "file": "adapters.py",
+      "line": 307,
+      "complexity": 14
+    }
+  ],
+  "topic_support": [
+    {
+      "topic": "URL 与参数",
+      "raise_sites": 10,
+      "raise_exception_types": [
+        "InvalidSchema",
+        "InvalidURL",
+        "MissingSchema"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "InvalidSchema",
+        "InvalidURL",
+        "MissingSchema",
+        "URLRequired"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "超时与连接",
+      "raise_sites": 7,
+      "raise_exception_types": [
+        "ConnectTimeout",
+        "ConnectionError",
+        "ReadTimeout",
+        "RetryError"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "ConnectTimeout",
+        "ConnectionError",
+        "ReadTimeout",
+        "RetryError",
+        "Timeout"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "编码与解码",
+      "raise_sites": 5,
+      "raise_exception_types": [
+        "ContentDecodingError",
+        "InvalidJSONError",
+        "RequestsJSONDecodeError",
+        "UnicodeError"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "ContentDecodingError",
+        "InvalidJSONError",
+        "JSONDecodeError"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "流式传输",
+      "raise_sites": 4,
+      "raise_exception_types": [
+        "ChunkedEncodingError",
+        "StreamConsumedError",
+        "UnrewindableBodyError"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "ChunkedEncodingError",
+        "StreamConsumedError",
+        "UnrewindableBodyError"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "代理 Proxy",
+      "raise_sites": 4,
+      "raise_exception_types": [
+        "InvalidProxyURL",
+        "ProxyError"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "InvalidProxyURL",
+        "ProxyError"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "SSL/TLS 证书",
+      "raise_sites": 3,
+      "raise_exception_types": [
+        "RequestsSSLError",
+        "SSLError"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "SSLError"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "请求头 Header",
+      "raise_sites": 3,
+      "raise_exception_types": [
+        "InvalidHeader"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "InvalidHeader"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "安装与导入",
+      "raise_sites": 0,
+      "raise_exception_types": [],
+      "warning_sites": 3,
+      "warning_types": [
+        "RequestsDependencyWarning"
+      ],
+      "defined_exception_types": [
+        "RequestsDependencyWarning"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "重定向",
+      "raise_sites": 1,
+      "raise_exception_types": [
+        "TooManyRedirects"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "TooManyRedirects"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "响应对象",
+      "raise_sites": 1,
+      "raise_exception_types": [
+        "HTTPError"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [
+        "HTTPError"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "兼容性与回归",
+      "raise_sites": 0,
+      "raise_exception_types": [],
+      "warning_sites": 1,
+      "warning_types": [
+        "FileModeWarning"
+      ],
+      "defined_exception_types": [
+        "FileModeWarning"
+      ],
+      "has_source_signal": true
+    },
+    {
+      "topic": "Cookie 与会话",
+      "raise_sites": 1,
+      "raise_exception_types": [
+        "CookieConflictError"
+      ],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [],
+      "has_source_signal": true
+    },
+    {
+      "topic": "认证 Auth",
+      "raise_sites": 0,
+      "raise_exception_types": [],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [],
+      "has_source_signal": false
+    },
+    {
+      "topic": "文件上传 Multipart",
+      "raise_sites": 0,
+      "raise_exception_types": [],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [],
+      "has_source_signal": false
+    },
+    {
+      "topic": "平台与环境",
+      "raise_sites": 0,
+      "raise_exception_types": [],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [],
+      "has_source_signal": false
+    },
+    {
+      "topic": "HTTP 方法",
+      "raise_sites": 0,
+      "raise_exception_types": [],
+      "warning_sites": 0,
+      "warning_types": [],
+      "defined_exception_types": [],
+      "has_source_signal": false
+    }
+  ]
+}

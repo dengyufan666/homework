@@ -1,0 +1,21 @@
+﻿label,count,share,open_rate,median_resolution_days
+Bug,130,3.09,6.15,54.47
+Contributor Friendly,118,2.8,1.69,53.79
+Feature Request,99,2.35,6.06,19.32
+Planned,78,1.85,10.26,146.79
+Propose Close,72,1.71,1.39,97.91
+Question/Not a bug,71,1.69,0.0,0.0
+actions/autoclose-qa,48,1.14,0.0,0.0
+Needs More Information,40,0.95,0.0,23.33
+Documentation,30,0.71,6.67,175.72
+Breaking API Change,26,0.62,46.15,446.54
+actions/autoclose-feat,26,0.62,0.0,0.0
+Needs Info,20,0.48,5.0,18.18
+GAE Support,18,0.43,0.0,0.53
+Needs BDFL Input,18,0.43,11.11,248.18
+Fixed,12,0.29,0.0,33.25
+3.0,8,0.19,12.5,133.77
+Please Review,4,0.1,0.0,6.98
+PR(s) Wanted,4,0.1,0.0,67.04
+spam,4,0.1,0.0,0.03
+Minion Seal of Approval,1,0.02,0.0,130.29

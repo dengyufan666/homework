@@ -1,0 +1,53 @@
+Source path:... C:\Users\dengyufan\AppData\Local\Doubao\User Data\sandbox_runtime\bases\443d029cf52a32ab98529bf54f395ce1\python\Lib\site-packages\requests\sessions.py
+Starting var:.. self = <requests.sessions.Session object at 0x000001882759A360>
+Starting var:.. method = 'get'
+Starting var:.. url = 'http://127.0.0.1:60759/'
+Starting var:.. params = None
+Starting var:.. data = None
+Starting var:.. headers = None
+Starting var:.. cookies = None
+Starting var:.. files = None
+Starting var:.. auth = None
+Starting var:.. timeout = 5
+Starting var:.. allow_redirects = True
+Starting var:.. proxies = None
+Starting var:.. hooks = None
+Starting var:.. stream = None
+Starting var:.. verify = None
+Starting var:.. cert = None
+Starting var:.. json = None
+13:08:26.273061 call       557     def request(
+13:08:26.548153 line       619         if isinstance(url, bytes):
+13:08:26.563191 line       623         req = Request(
+13:08:26.582969 line       624             method=method.upper(),
+13:08:26.598786 line       625             url=url,
+13:08:26.615312 line       626             headers=headers,
+13:08:26.632098 line       627             files=files,
+13:08:26.650192 line       628             data=data or {},
+13:08:26.668679 line       629             json=json,
+13:08:26.689817 line       630             params=params or {},
+13:08:26.707025 line       631             auth=auth,
+13:08:26.723113 line       632             cookies=cookies,
+13:08:26.737768 line       633             hooks=hooks,
+13:08:26.758425 line       623         req = Request(
+New var:....... req = <Request [GET]>
+13:08:26.776474 line       635         prep = self.prepare_request(req)
+New var:....... prep = <PreparedRequest [GET]>
+13:08:27.532321 line       637         assert _is_prepared(prep)
+13:08:27.558834 line       639         proxies = proxies or {}
+Modified var:.. proxies = {}
+13:08:27.571784 line       641         settings = self.merge_environment_settings(
+13:08:27.612192 line       642             prep.url, proxies, stream, verify, cert
+13:08:27.629198 line       641         settings = self.merge_environment_settings(
+New var:....... settings = {'proxies': OrderedDict(), 'stream': False, 'verify': True, 'cert': None}
+13:08:27.641494 line       647             "timeout": timeout,
+13:08:27.672981 line       648             "allow_redirects": allow_redirects,
+13:08:27.693278 line       646         send_kwargs = {
+New var:....... send_kwargs = {'timeout': 5, 'allow_redirects': True}
+13:08:27.710184 line       650         send_kwargs.update(settings)
+Modified var:.. send_kwargs = {'timeout': 5, 'allow_redirects': True...': False, 'verify': True, 'cert': None}
+13:08:27.741172 line       651         resp = self.send(prep, **send_kwargs)
+13:08:29.814612 exception  651         resp = self.send(prep, **send_kwargs)
+Exception:..... requests.exceptions.ConnectionError: H...: [WinError 10061] 由于目标计算机积极拒绝，无法连接。"))
+Call ended by exception
+Elapsed time: 00:00:03.600637
